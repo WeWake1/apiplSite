@@ -355,3 +355,17 @@ Zip: `deploy/ambica-site-2026-11-11-1410.zip`.
 - **Internal links:** OK. Every sitemap page has at least 2 links from other pages, and product pages have 2–12.
 - **Sitemap `lastmod` (approved):** now the date of the newest Git commit touching each page's own content: its page file, `content/*.md`, its renders folder, and `products.json` / `categories.ts` where used. It ignores layout and styles. **Commit before building**, or the dates stay at the last commit.
 - Zip: `deploy/ambica-site-2026-11-21-1434.zip`.
+
+### 23 November 2026: Step 4 keyword research (draft)
+
+- Live check: the 21 Nov zip is up (sitemap shows the real lastmod dates).
+- **Keyword map:** `docs/seo-plan/keyword-research/keyword-map.md`. Raw data: 1,702 Google autocomplete (India) suggestions in `raw/`.
+- **Findings:**
+  - furniture searches crowd "pallets Bangalore";
+  - marketplaces (IndiaMART, TradeIndia, etc.) own the buyer searches;
+  - exporters search questions (validity, which countries, HSN/GST, container counts);
+  - Trends: "Bangalore" 84 vs "Bengaluru" 28.
+- **Owner's offers** (full list in the keyword map): compressed wood, plywood, rubberwood and plastic pallets (new and used), jungle and other local woods; used, second-hand and refurbished EPAL pallets; buy-back, repair and scrap collection; dunnage and skids; fumigation certificates; machine and seaworthy export packing; stretch wrapping; packing materials; 12 industry groups. **Not offered:** wooden or plywood boxes and crates of any kind.
+- **"Ambica Timber" is a competitor, unrelated.** Keep its details apart in listings (step 7).
+- **Volumes are still missing.** Bing Webmaster Tools isn't signed in on the Chrome profile Claude uses; the owner needs to sign in there. Google Trends is too coarse for the niche terms.
+- **GA4 key events:** still to confirm with the owner.

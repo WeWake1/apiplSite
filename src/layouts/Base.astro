@@ -116,8 +116,11 @@ const business = {
       site.ga4Id && (
         <>
           <script async src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`} />
+          {/* define:vars wraps this script in a function, so gtag must be put on window explicitly: the lead
+              events (below and in contact/index.astro) call window.gtag. Fixed 29 Nov 2026; before that,
+              page views worked but the lead events were silently dropped. */}
           <script is:inline define:vars={{ id: site.ga4Id }}>
-            window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', id);
+            window.dataLayer = window.dataLayer || []; window.gtag = function gtag(){ window.dataLayer.push(arguments); }; window.gtag('js', new Date()); window.gtag('config', id);
           </script>
         </>
       )

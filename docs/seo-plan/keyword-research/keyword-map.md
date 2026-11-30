@@ -205,3 +205,25 @@ One short page per industry: what the industry ships, which pallet suits it, and
 1. Add monthly volumes (Bing Keyword Research and/or Google Keyword Planner, India and Karnataka) and re-rank the priorities.
 2. ~~The owner answers the open questions~~ Done on 23 Nov (see "What Ambica offers"). Still open: the delivery area (which cities and states), and whether EPAL India allows advertising the repair of EPAL pallets.
 3. Step 5: rewrite titles, descriptions and headings on the existing pages against this map, then build the new pages (heat-treated export, used EPAL, custom pallets) one at a time with the owner's approval.
+
+## Update, 29 November 2026
+
+- **Bing Keyword Research, India, last 12 months:** pallet 4.3K · pallets 2K · wooden pallets 1.6K · plastic pallets 731 · wooden pallet 596 · pallet bed 183 · euro pallet 183 · pallet size 159 · wood pallets 121 · ispm 15 100 · epal pallets 57 · heat treated pallets 24 · used pallets 1.
+  - "Not enough data" for: pallet manufacturers (in bangalore), wooden pallet manufacturers in bangalore, pallet collar, export pallets, wooden pallet price, compressed wood pallets.
+  - Bing's share of Indian search is small, so use these as relative sizes only. Real Google volumes need Google Keyword Planner, which needs a free Google Ads account created by the owner.
+- **Bangalore vs Bengaluru (Google Trends):**
+  - Karnataka, all searches: 83 vs 23;
+  - India, Business & Industrial: 82 vs 8;
+  - "manufacturers in …": 64 vs 1;
+  - "suppliers in …": 21 vs 0.
+
+  **Decision: "Bangalore" in titles and headings**; Bengaluru stays in the address and body text.
+- **Google results (India, 29 Nov) for "wooden pallet manufacturers in bangalore":** kamathwoods.com, justdial.com, hmswoodenboxandpacking.co.in, kapnil.in, sunlightpallets.com, dir.indiamart.com, sreevinayakapackaging.in. **ambicapatterns.com is not in the top results.** Map box: Karnataka Wood Traders, Radha Wooden Pallets.
+- **"heat treated pallets bangalore":** IndiaMART, Justdial, sreevinayakapackaging.in, kamathwoods.com, pallethfi.com, ecosolution.in. Not us.
+- **"pallet manufacturers in chennai":** pahaso.com, rajanawood.com, justdial.com, balasubramaniamindustries.com, kapnil.in.
+- **Delivery area (owner):** all of South India: Karnataka, Tamil Nadu (incl. Chennai, Hosur, Coimbatore), Telangana (Hyderabad), Andhra Pradesh, Kerala.
+- **"pallet bed":**
+  - Visitors who come for something we don't sell, and leave, don't raise our rankings for "pallet" searches. Google ranks a page for what the page is about.
+  - **But** competitor hmswoodenboxandpacking.co.in ranks for "pallet bed bangalore" by selling plain pinewood pallets for beds ("from ₹1,900"), so this is a real sales opportunity *if* Ambica will sell small quantities to individuals (see the content roadmap, phase 3).
+- **EPAL India confirmed (owner, 29 Nov):** "Used EPAL Pallets", "Second-hand EPAL Pallets", "Refurbished EPAL Pallets" and EPAL repair may be advertised.
+- **Next documents:** `../questions-and-guides.md` (FAQs and guides), `../content-roadmap.md` (all new pages and their order), `../listings-audit.md` (IndiaMART, Justdial, TradeIndia, Google Business Profile).

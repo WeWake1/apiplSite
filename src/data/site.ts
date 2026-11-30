@@ -6,9 +6,9 @@ export const site = {
   name: 'Ambica Patterns',
   legalName: 'Ambica Patterns India Pvt Ltd',
   tagline: 'Perfection is Our Habit !!',
-  founded: 2001,
+  founded: 2000, // owner, 29 Nov 2026 (matches IndiaMART); the Pvt Ltd company was incorporated in 2010
   description:
-    'Wooden pallet manufacturer in Bengaluru since 2001: Euro-size and CP-type pallets, GMA, pinewood and hardwood pallets and pallet collars. ISPM-15 heat treatment (IN-083), ISO 9001, PEFC / FSC.',
+    'Wooden pallet manufacturer in Bengaluru since 2000: Euro-size and CP-type pallets, GMA, pinewood and hardwood pallets and pallet collars. ISPM-15 heat treatment (IN-083), ISO 9001, PEFC / FSC.',
 
   address: {
     street: 'No. 6/7, Hesarghatta Main Road, Near Railway Station, Chikkabanavara',

@@ -220,23 +220,23 @@ Cloning Pallet Euro into a folder called `palletEuroSite` keeps the same layout 
 
 We work through `docs/seo-plan/` one step at a time. For each step: explain it, do it, verify it, record it here. The owner wants to understand each step in depth, so explain the why, not just the how.
 
-| # | Step | Status (7 Nov 2026) | Evidence / notes |
+| # | Step | Status (updated 29 Nov 2026) | Evidence / notes |
 |---|---|---|---|
 | 1 | One official address: https://ambicapatterns.com | Done, verified | The www, http and .in addresses and the old `.html` pages all 301 to the matching .com page (checked with curl). `http://ambicapatterns.in` takes 2 hops (Hostinger forces HTTPS first), which is fine. The live site matches the latest build. |
 | 1b | Sitemap in Search Console | Done, verified | `sitemap.xml` shows "Success" with 44 discovered pages, which is every page (404 and thank-you are left out on purpose). |
 | 1c | Home page indexed | Done, verified | URL Inspection: "URL is on Google", HTTPS OK. |
 | 2 | .in moved to .com in Search Console | Done, started 7 Nov 2026 | Change of address is running (Google keeps it active for 180 days). Keep the .in redirect file (`tools/deploy/ambicapatterns-in/.htaccess`) and the .in domain registration for at least a year, ideally for good. Never touch .in DNS: `sales@ambicapatterns.in` email runs on Google Workspace (MX records). |
-| 2b | Bing Webmaster Tools (also feeds ChatGPT search and DuckDuckGo) | Not confirmed | Sign in at bing.com/webmasters, then "Import from Google Search Console". |
-| 3 | Technical audit of the live site | In progress | (a) `/pallet-designer/`: owner keeps it, now `noindex` and crawlable (11 Nov, see below). (b) Still to check: every title and description, canonicals, structured data (Rich Results Test), Core Web Vitals and PageSpeed (mobile), images and alt text, internal links, and the Search Console "Pages" report once it fills in (1–3 weeks). |
-| 4 | Keyword research | To do | Markets (owner): Bengaluru and Karnataka, the rest of India, Indian exporters, buyers abroad. |
-| 5 | On-page optimisation against the keywords | To do | |
-| 6 | Google Business Profile | To do | The owner has the login. Check that the website link is https://ambicapatterns.com and that name, address and phone match the site exactly. |
-| 7 | Listings (IndiaMART, JustDial, TradeIndia, Bing Places, Apple Business Connect) | To do | Same name, address and phone everywhere (NAP). No EPAL claims. |
+| 2b | Bing Webmaster Tools (also feeds ChatGPT search and DuckDuckGo) | Done (owner, 20 Nov) | Imported from GSC. Recommendations (29 Nov): IndexNow (proposed), missing description on old `/about.html` (redirects now; clears on rescan), few backlinks (steps 7 and 10). |
+| 3 | Technical audit of the live site | Done (21 Nov) | 404s, quote links, designer noindex, font CLS (product pages now Performance 100, CLS 0), contrast, sitemap lastmod. Details in the 11–21 Nov sections below. |
+| 4 | Keyword research | Done, draft (29 Nov) | `docs/seo-plan/keyword-research/keyword-map.md`, `questions-and-guides.md`, `content-roadmap.md`. Google Keyword Planner volumes still optional (owner would need a Google Ads account). |
+| 5 | On-page optimisation against the keywords | Next | Content roadmap, phase 1: "Bangalore" in titles, home H1, descriptions ≤150, South India `areaServed`, `sameAs`, founding year. |
+| 6 | Google Business Profile | Audited (29 Nov) | 4.5★ (11), 9,179 views, links to the .com. **Its phone (91102 80274) differs from the website**; the name has "(INDIA)". See `docs/seo-plan/listings-audit.md`. |
+| 7 | Listings (IndiaMART, JustDial, TradeIndia, Bing Places, Apple Business Connect) | Audited (29 Nov) | `docs/seo-plan/listings-audit.md`. None of IndiaMART, Justdial or TradeIndia links to the website. IndiaMART has a "Euro Epal Pallets" product, boxes and crates, and generic About text. Justdial main category = wooden packaging box. Founding year 1991/2000/2001 conflicts. |
 | 8 | Reviews routine | To do | |
-| 9 | Content (guides, real photos, case studies) | To do | |
+| 9 | Content (guides, real photos, case studies) | Planned (29 Nov) | 21 guides plus FAQ blocks in `docs/seo-plan/questions-and-guides.md`; order in `content-roadmap.md`. |
 | 10 | Links and reputation | To do | |
 | 11 | AI search (AI Overviews, ChatGPT and others) | To do | |
-| 12 | Measurement | To do | GA4 is wired but off (`site.ga4Id` is empty in `src/data/site.ts`). Turning it on needs the owner's decision and a privacy policy update. |
+| 12 | Measurement | Live (21 Nov); lead events fixed 29 Nov | GA4 G-M1HF49H6XK. The lead events never fired before 29 Nov (window.gtag bug). Fixed in zip `ambica-site-2026-11-29-1928.zip`; after upload, mark the 4 events as key events. |
 
 ### Re-verified 11 November 2026
 
@@ -369,3 +369,36 @@ Zip: `deploy/ambica-site-2026-11-11-1410.zip`.
 - **"Ambica Timber" is a competitor, unrelated.** Keep its details apart in listings (step 7).
 - **Volumes are still missing.** Bing Webmaster Tools isn't signed in on the Chrome profile Claude uses; the owner needs to sign in there. Google Trends is too coarse for the niche terms.
 - **GA4 key events:** still to confirm with the owner.
+
+### 29 November 2026: Analytics fix, Bing, listings audit, FAQ and page plan
+
+- **GA4 lead events were never sent.** `define:vars` wraps the inline gtag script in a function, so `gtag` wasn't global, and the `window.gtag` calls in Base.astro and contact were no-ops. Page views still worked.
+  - **Fix:** `window.gtag = function gtag(){…}` in Base.astro.
+  - **Tested with the real gtag.js** (sending blocked via `window['ga-disable-G-M1HF49H6XK']`): whatsapp, phone and email clicks and generate_lead all reach the dataLayer, and the form still redirects.
+  - The earlier test was wrong because it replaced `window.gtag` with a stub.
+  - **Lesson:** test against the real library.
+  - Zip `deploy/ambica-site-2026-11-29-1928.zip`.
+- **GA4 status:** 32 users in the last 7 days, 0 key events. After upload, the 4 events must be marked as key events, or created by name under Admin → Key events.
+- **Bing:**
+  - 3 recommendations: IndexNow (high, proposed to the owner); missing description on old `/about.html` (redirects, ignore); few backlinks.
+  - Keyword volumes are recorded in the keyword map; Bing India data is thin.
+- **Bangalore vs Bengaluru:** Bangalore wins (business searches 82 vs 8; "manufacturers in" 64 vs 1). Use Bangalore in titles.
+- **Google results check:** ambicapatterns.com is not in the top results for "wooden pallet manufacturers in bangalore" or "heat treated pallets bangalore". Competitors' sites are small, so this is winnable.
+- **Listings audit:** `docs/seo-plan/listings-audit.md`.
+- **New docs:** `docs/seo-plan/questions-and-guides.md` (21 guides, FAQ blocks, PAA evidence) and `docs/seo-plan/content-roadmap.md` (phases 1–6, the build routine, the timeline).
+- **Owner facts (29 Nov):**
+  - delivers across all of South India;
+  - EPAL India OK'd "used / second-hand / refurbished EPAL pallets" and repair;
+  - believes "pallet bed" traffic helps rankings. Claude explained that it doesn't by itself, but selling bed pallets to individuals is a real opportunity, as a competitor does.
+- **Owner decisions (29 Nov, later the same day):**
+  - **Founded 2000:** `site.founded`, the site description and the home description changed; the About page now says 26+ years.
+  - **Phones:** keep all three for now (memory `pending-nap-decisions`).
+  - **Boxes and crates:** Ambica no longer makes them, but the listings stay for now.
+  - **Pallet bed:** no; bulk only.
+  - **IndexNow approved.** The key is `acb5b3a92b7d9354a609034c7fe7ba88`, file `public/acb5b3a92b7d9354a609034c7fe7ba88.txt`. `tools/deploy/indexnow.sh <urls>` or `--all`; it checks the key file is live first, so run it only after upload.
+  - **GA4 key events:** they can't be created in advance in GA4's current UI. After upload, trigger the 4 events, wait up to 24 h, then star them.
+  - **Google Keyword Planner:** the owner will create a free Google Ads account (Expert mode, no campaign); then Claude pulls India and Karnataka volumes.
+- **Upload `deploy/ambica-site-2026-11-29-1948.zip`** (it contains everything from today; the 19:28 zip is superseded). After upload, Claude:
+  1. checks `window.gtag` live;
+  2. runs `tools/deploy/indexnow.sh --all` once;
+  3. requests indexing for the home and About pages (year change).

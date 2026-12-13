@@ -436,3 +436,66 @@ Zip: `deploy/ambica-site-2026-11-11-1410.zip`.
   - `deploy/ambica-site-2026-11-30-1121.zip` was built before a commit, so its sitemap dates are wrong; don't upload it.
   - **To ship:** the owner commits → Claude runs `npm run deploy:zip` → the owner uploads → Claude runs `tools/deploy/indexnow.sh --all` and requests indexing for `/` in GSC.
 - **Not checkable today:** GA4 key events and Search Console numbers. The Chrome extension isn't connected in this session.
+
+### 13 December 2026, later: committed, new zip, Analytics and Search Console
+
+- **The owner committed the phase 1 work** (commit `06c0ac5`, 40 files; it also added the old 30 Nov zip to git, which is harmless).
+- **New zip: `deploy/ambica-site-2026-12-13-1531.zip`** (46 pages, 1,277 files). Checked in `dist/`: the new titles, the eyebrow H1, the delivery FAQ, the 5-state `areaServed`, the 4 `sameAs` listings, and sitemap lastmod 2026-12-13 for the 40 changed pages.
+  - **After upload:** `tools/deploy/indexnow.sh --all`, check live (contact title, `areaServed`), and request indexing for `/` in GSC.
+- **GA4:** Admin → Events → Recent events now lists `whatsapp_click`, `phone_click`, `email_click` and `generate_lead`, so they can be starred. Waiting for the owner's OK.
+- **Search Console (13 Dec):**
+  - 85 web search clicks (3 months), up from 46 on 30 Nov;
+  - 31 indexed, 34 not indexed: 10 redirects and 9 alternate-canonical (old addresses, expected), 11 discovered but not crawled yet, 3 crawled but not indexed, and one 404 (its fix is being validated).
+  - **Product snippets: 2 invalid**, because "Either offers, review, or aggregateRating should be specified". This is the known no-prices choice (see 20 Nov), and it doesn't affect rankings. More product pages will show it as Google crawls them. Only publishing prices would clear it. That's for the owner to decide and isn't urgent.
+
+### 13 December 2026, evening: deployed, indexing, Bing, page draft
+
+- **Deployed `ambica-site-2026-12-13-1531.zip`.**
+  - The owner had emptied `public_html` and uploaded the zip without extracting it, so the site was down (403 / Hostinger 404) for about 35 minutes. Claude extracted it in hPanel File Manager.
+  - "Extract → Here" puts the files in a **subfolder named after the zip**; they then have to be cut and pasted up into `public_html`. Next time, use "Extract to → Select folder…" and pick `public_html`, or move them the same way.
+  - **Checked:** every live file was hash-compared with `dist/`. Pages, scripts, CSS, GLBs and WebP all match. JPG/PNG differ only because Hostinger's CDN re-encodes them on the fly. `/index.html` redirects to `/` and `.htaccess` returns 403, both by design.
+  - **Still in `public_html`:** the uploaded zip and an empty `ambica-site-2026-12-13-1531/` folder. hPanel deletes permanently, so Claude asked the owner before removing them.
+  - The Chrome `file_upload` tool takes only 10 MB per call, so Claude can't upload a full 41 MB zip. Compared with the 29 Nov zip, only 47 files (HTML and the sitemap) had changed; a changed-files-only zip would fit.
+- **GA4:** `email_click`, `generate_lead`, `phone_click` and `whatsapp_click` are now **key events** (the memory reminder is deleted).
+- **IndexNow:** sent all 44 URLs (HTTP 200), plus the old `/about.html`, `/contact.html`, `/products.html` and `/index.php`, so Bing sees their redirects.
+- **Search Console:**
+  - Sitemap resubmitted.
+  - Indexing requested (the daily limit is about 10–11) for `/`, `/products/pinewood-pallets/`, `/quality-certifications/`, hw01, pw01, pw02, pw04, pw05, pw06, pw08 and cp9.
+  - **Still to request:** hw06 and pallet-collar-1200x800 (quota exceeded). hw04 is already indexed.
+  - **Not indexed, by design:**
+    - 10 redirects (www, http, .html, .php);
+    - 9 `contact/?product=…` URLs, canonical to `/contact/`;
+    - `www…/products.html` (redirects).
+  - The 404 (`www…/index.php`) now redirects; its validation is running.
+  - Manual actions: none. Security: none.
+  - Messages: "50 clicks in 28 days" (3 Dec).
+  - Links: 16 external links from 5 low-quality directories.
+- **Bing recommendations:**
+  - Description missing on `/about.html` and `/contact.html`: stale, both redirect (sent via IndexNow).
+  - `<img>` without alt on `/` and `/about/`: the home gallery's aria-hidden duplicate copies (`alt=""`) and the About "range index" thumbnails (`alt=""`, rendered as a bare `alt`). Both are deliberate for accessibility. Proposed fix: give them real alt text but keep them `aria-hidden`. **Waiting for the owner's OK.**
+  - Inbound links: Bing sees **1** referring domain (credhive.in). The competitor kamathwoods.com has 8, all directories.
+  - Plan proposed to the owner: website links on IndiaMART, TradeIndia and Justdial; Bing Places (import from GBP); a local industry association; customers and suppliers. No paid link packages.
+- **Phase 2 page 1 drafted:** `docs/seo-plan/drafts/heat-treated-export-pallets.md` (`/heat-treated-pallets/`). Its **[ASK]** lines need the owner's answers: heat-treatment certificate per consignment, export lead time, delivery to ports or ICD, and minimum order.
+
+### 13 December 2026, late: alt text live, a better upload method, owner's answers
+
+- **Owner's OK:** add alt text; delete the leftovers; set up Bing Places together.
+- **Leftovers deleted:** the 40.8 MB zip and the empty folder in `public_html`, which now holds the site's 24 items only.
+- **Alt text (live):**
+  - `about.astro` range-index thumbnails: `alt={product name}` plus `aria-hidden="true"`.
+  - `index.astro` gallery duplicates: `alt={alt}`, with `aria-hidden` kept.
+  - Screen readers still skip them; Bing sees alt text.
+  - Only `/` and `/about/` changed; both are verified live, byte for byte, and sent via IndexNow.
+- **New upload method, tested and working (no downtime, no subfolder):**
+  1. `npm run build`, then compare `dist/` with the previous build or the live files, and zip **only the changed files** (paths relative to `public_html`).
+  2. In hPanel File Manager → `public_html` → **Upload → Upload files**. This opens a dialog with a file input ("Drop files or folders here"). Chrome's `file_upload` works on that input, up to 10 MB per call.
+     - **Don't** use the page's other file input: it belongs to Hostinger's AI "Agent" composer. One attempt went there; the zip type was rejected and nothing was sent.
+  3. Right-click the zip → **Extract to → Here, replacing existing files**. The dialog says files "go straight into this folder", and same-named files are replaced. Plain "Here" creates a subfolder; don't use it.
+  4. Delete the uploaded zip. Hash-check the changed URLs live. Run IndexNow for them.
+  - **Caveat:** files deleted from the site stay on the server. List the removed paths from the diff and delete them by hand (or redirect them).
+- **Bing Places:** `bing.com/forbusiness` asks how to sign in (Google / Facebook / Microsoft / work account). Claude stopped there; **the owner signs in.** Then choose "import from Google Business Profile" and check the details before publishing.
+- **Listings (owner has no logins at hand):** IndiaMART, Justdial and TradeIndia all allow login by OTP to the registered mobile. Once the owner is logged in on this Chrome, Claude can make the edits from `listings-audit.md`. IndiaMART is paid, so its account manager can also make the changes on request.
+- **Heat-treated page:**
+  - The owner's answers are in the draft: a certificate with every order; urgent orders within days; port or depot delivery when needed; usually 50+ pallets but any quantity. No [ASK] lines remain.
+  - **Waiting for the owner's approval of the wording**, then build.
+- **Tomorrow:** request indexing for hw06 and pallet-collar-1200x800 (today's quota was used).

@@ -105,7 +105,7 @@ const faqs = [
     <div class="gallery-scroller" data-direction="left" data-speed="slow">
       <div class="scroller-inner">
         {galleryImgs.map(({ img, alt }) => <img src={img.src} width={img.attributes.width} height={img.attributes.height} alt={alt} loading="lazy" decoding="async" />)}
-        {galleryImgs.map(({ img }) => <img src={img.src} width={img.attributes.width} height={img.attributes.height} alt="" aria-hidden="true" loading="lazy" decoding="async" />)}
+        {galleryImgs.map(({ img, alt }) => <img src={img.src} width={img.attributes.width} height={img.attributes.height} alt={alt} aria-hidden="true" loading="lazy" decoding="async" />)}
       </div>
     </div>
   </section>

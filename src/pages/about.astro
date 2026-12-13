@@ -68,7 +68,7 @@ const commitments = [
                   <span class="ri-line">{c.line}</span>
                 </span>
                 <span class="ri-count">{n} {n === 1 ? 'model' : 'models'}</span>
-                <Image class="ri-img" src={mainImage(productBySlug[c.heroProduct]).src} alt="" widths={[160, 240]} sizes="120px" loading="lazy" />
+                <Image class="ri-img" src={mainImage(productBySlug[c.heroProduct]).src} alt={productBySlug[c.heroProduct].name} aria-hidden="true" widths={[160, 240]} sizes="120px" loading="lazy" />
                 <span class="ri-arrow" aria-hidden="true"><Fa name="arrow-right" /></span>
               </a>
             </li>

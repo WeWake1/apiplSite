@@ -1,6 +1,6 @@
 ---
 metaTitle: "Pinewood Pallet 1000 × 1000 mm | 4-Way, Perimeter Base"
-metaDescription: "Square 4-way pinewood block pallet 1000 × 1000 × 146 mm with nine top boards and a perimeter base. Made in Bengaluru by Ambica Patterns; ISPM-15 heat treatment available."
+metaDescription: "Square 4-way pinewood block pallet 1000 × 1000 × 146 mm with nine top boards and a perimeter base. Made in Bangalore, ISPM-15 on request."
 summary: "A compact 1000 × 1000 mm square block pallet with a nine-board deck and a perimeter base."
 highlights:
   - "1000 × 1000 × 146 mm, 4-way entry"

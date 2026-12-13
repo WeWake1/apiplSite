@@ -1,7 +1,7 @@
 ---
 title: "ISPM-15 Heat Treatment for Wooden Pallets, Explained"
-metaTitle: "ISPM-15 Heat Treatment for Pallets Explained | HT Stamp Guide"
-metaDescription: "What ISPM-15 is, why export pallets need heat treatment, how the HT process works and how to read the IPPC stamp. A plain-English guide for Indian exporters."
+metaTitle: "ISPM-15 Heat Treatment for Pallets Explained | HT Stamp"
+metaDescription: "What ISPM-15 is, why export pallets need heat treatment, how the HT process works and how to read the IPPC stamp. A guide for Indian exporters."
 summary: "Why export pallets must be heat treated, how ISPM-15 treatment works, and how to read the IPPC stamp on a pallet."
 published: 2026-10-17
 heroProduct: "cp1-type-pallet-1000x1200"

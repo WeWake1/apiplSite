@@ -1,6 +1,6 @@
 ---
 metaTitle: "Pinewood Pallet 1120 × 1120, Full Bottom Deck | 4-Way"
-metaDescription: "4-way pinewood pallet 1120 × 1120 × 150 mm with a two-layer base and full bottom deck for stacking and racking. Made in Bengaluru by Ambica Patterns, ISPM-15 available."
+metaDescription: "4-way pinewood pallet 1120 × 1120 × 150 mm with a two-layer base and full bottom deck for stacking and racking. Made in Bangalore, ISPM-15 on request."
 summary: "A square 4-way pinewood pallet with a full bottom deck, for stacking and even support on racking."
 highlights:
   - "1120 × 1120 × 150 mm, 4-way entry"

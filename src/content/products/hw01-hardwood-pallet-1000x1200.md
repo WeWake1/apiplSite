@@ -1,6 +1,6 @@
 ---
 metaTitle: "Hardwood Pallet 1000 × 1200 mm | Heavy-Duty 4-Way Block"
-metaDescription: "Heavy-duty hardwood block pallet 1000 × 1200 × 161 mm: 10 top boards, 9 blocks, perimeter base, 4-way entry. Made in Bengaluru by Ambica Patterns; ISPM-15 available."
+metaDescription: "Heavy-duty hardwood block pallet 1000 × 1200 × 161 mm: 10 top boards, 9 blocks, perimeter base, 4-way entry. Made in Bangalore, ISPM-15 on request."
 summary: "A heavy-duty 1000 × 1200 mm hardwood block pallet with a near-closed deck and a perimeter base."
 highlights:
   - "1000 × 1200 × 161 mm, 4-way entry"

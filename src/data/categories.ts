@@ -23,9 +23,9 @@ export const categories: Category[] = [
     name: 'Euro-Size Pallets',
     tab: 'Euro-Size',
     heroProduct: 'euro-pallet-1200x800',
-    metaTitle: 'Euro-Size Wooden Pallets 1200 × 800 & 1200 × 1000 | Bangalore',
+    metaTitle: 'Euro-Size Wooden Pallets 1200×800 & 1200×1000 | Bangalore',
     metaDescription:
-      'Euro-size wooden pallets made in Bengaluru: 1200 × 800 × 144, 1200 × 1000 perimeter base and 1000 × 1200 industrial pallets. 4-way, chamfered corners, ISPM-15 heat treated.',
+      'Euro-size wooden pallets made in Bangalore: 1200 × 800, 1200 × 1000 perimeter base and 1000 × 1200 industrial. 4-way, chamfered, ISPM-15 heat treated.',
     line: '1200 × 800 and 1200 × 1000, 4-way, chamfered corners',
     summary:
       'Pallets built to the Euro pallet family dimensions and construction: 1200 × 800 and two 1200 × 1000 industrial formats, 4-way entry, chamfered corners, heat treated for export.',
@@ -71,7 +71,7 @@ export const categories: Category[] = [
     heroProduct: 'cp3-type-pallet-1140x1140',
     metaTitle: 'CP1–CP9 Type Chemical Pallets | Manufacturer in Bangalore',
     metaDescription:
-      'CP-type chemical pallets in all nine CP sizes, CP1 to CP9 (1000 × 1200 to 1140 × 1140), built to the standard CP dimensions and layouts in Bengaluru. ISPM-15 heat treated.',
+      'CP1 to CP9 chemical pallets (1000 × 1200 to 1140 × 1140) built to the standard CP dimensions and layouts in Bangalore. ISPM-15 heat treated for export.',
     line: 'CP1 to CP9 for drums, sacks, octabins and IBCs',
     summary:
       'All nine chemical-industry formats, CP1 to CP9, built to the standard CP dimensions and board layouts for drums, sacks, octabins and bulk containers.',
@@ -122,7 +122,7 @@ export const categories: Category[] = [
     heroProduct: 'pw03-pinewood-pallet-1120x1120',
     metaTitle: 'Pinewood Pallets Manufacturer in Bangalore | 4-Way & 2-Way',
     metaDescription:
-      'Pinewood pallets made in Bengaluru: 4-way block, 2-way stringer and skid pallets in 800 × 1200, 1000 × 1200, 1100 × 1100, 1120 × 1120 and custom sizes. ISPM-15 on request.',
+      'Pinewood pallets made in Bangalore: 4-way block, 2-way stringer and skid pallets in standard and custom sizes. ISPM-15 heat treated on request.',
     line: 'Block, stringer and skid pallets in popular sizes',
     summary:
       'Light, strong for their weight and economical: pinewood block, stringer and skid pallets in popular sizes or built to yours.',
@@ -164,7 +164,7 @@ export const categories: Category[] = [
     heroProduct: 'hw05-hardwood-pallet-1275x1275',
     metaTitle: 'Heavy-Duty Hardwood Pallets | Manufacturer in Bangalore',
     metaDescription:
-      'Heavy-duty hardwood pallets made in Bengaluru: 4-way block, 2-way stringer and skid pallets from 1000 × 1200 to 1275 × 1275 mm for machinery, metals and heavy industrial loads.',
+      'Heavy-duty hardwood pallets made in Bangalore: 4-way block, 2-way stringer and skid pallets, 1000 × 1200 to 1275 × 1275 mm, for machinery and metals.',
     line: 'Heavy-duty pallets and skids for machinery and metal',
     summary:
       'Dense, heavy-duty hardwood block, stringer and skid pallets for machinery, metal and other heavy or concentrated loads.',
@@ -201,7 +201,7 @@ export const categories: Category[] = [
     heroProduct: 'gma-pallet-1220x1016',
     metaTitle: 'GMA Pallet 48 × 40 (1220 × 1016 mm) Manufacturer in India',
     metaDescription:
-      'GMA 48 × 40 inch (1220 × 1016 mm) stringer pallets with notched stringers for exports to the USA and Canada. Made in Bengaluru, ISPM-15 heat treated.',
+      'GMA 48 × 40 inch (1220 × 1016 mm) stringer pallets with notched stringers for exports to the USA and Canada. Made in Bangalore, ISPM-15 heat treated.',
     line: '48 × 40 inch pallets for shipments to the USA and Canada',
     summary:
       'The 48 × 40 inch North American standard pallet with three notched stringers, for shipments to the USA and Canada.',
@@ -234,7 +234,7 @@ export const categories: Category[] = [
     heroProduct: 'pallet-collar-1200x800',
     metaTitle: 'Wooden Pallet Collars 1200 × 800 | Hinged & Stackable',
     metaDescription:
-      'Hinged wooden pallet collars for 1200 × 800 pallets, 195 mm high, with galvanised steel corner hinges. Stack to build a crate, fold flat when empty. Made in Bengaluru.',
+      'Hinged wooden pallet collars for 1200 × 800 pallets, 195 mm high, with galvanised hinges. Stack into a crate, fold flat when empty. Made in Bangalore.',
     line: 'Hinged collars that turn a pallet into a stackable crate',
     summary: 'Hinged wooden collars that turn a 1200 × 800 pallet into a stackable crate and fold flat when not in use.',
     intro: [

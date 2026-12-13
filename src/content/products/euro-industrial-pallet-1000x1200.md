@@ -1,6 +1,6 @@
 ---
 metaTitle: "Industrial Pallet 1000 × 1200 × 144 mm, 4-Way | Bangalore"
-metaDescription: "Euro-size industrial wooden pallets 1000 × 1200 × 144 mm: seven top boards, 145 mm blocks, chamfered corners and bottom boards, ISPM-15 heat treated. Made in Bengaluru."
+metaDescription: "Euro-size industrial wooden pallets 1000 × 1200 × 144 mm: seven top boards, 145 mm blocks, chamfered corners and base, ISPM-15 heat treated. Bangalore."
 summary: "The 1000 × 1200 mm industrial format with Euro pallet construction on a wider deck, for chemicals, bagged goods and larger cartons."
 highlights:
   - "1000 × 1200 × 144 mm, 4-way entry"

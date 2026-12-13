@@ -1,7 +1,7 @@
 ---
 title: "Euro vs CP vs GMA Pallets: Which One Do You Need?"
 metaTitle: "Euro vs CP vs GMA Pallets: Differences Explained"
-metaDescription: "Euro, CP and GMA pallets compared: sizes, construction, where each is used, what EPAL marking means and how to choose the right standard pallet for your market."
+metaDescription: "Euro, CP and GMA pallets compared: sizes, construction, where each is used, what EPAL marking means and how to choose the right pallet."
 summary: "The three big pallet standards side by side: what makes each one different and which industries and markets use them."
 published: 2026-10-17
 heroProduct: "cp6-type-pallet-1200x1000"

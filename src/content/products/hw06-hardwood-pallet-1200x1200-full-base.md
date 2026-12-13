@@ -1,6 +1,6 @@
 ---
 metaTitle: "Hardwood Pallet 1200 × 1200, Full Bottom Deck | 2-Way"
-metaDescription: "Hardwood 2-way stringer pallet 1200 × 1200 × 144 mm with four stringers and a full bottom deck that mirrors the top. Reversible, stiff and strong for heavy loads."
+metaDescription: "Hardwood 2-way stringer pallet 1200 × 1200 × 144 mm with four stringers and a full bottom deck that mirrors the top. Reversible and strong for heavy loads."
 summary: "A reversible 1200 × 1200 mm hardwood pallet on four stringers, with a full bottom deck that mirrors the top deck."
 highlights:
   - "1200 × 1200 × 144 mm, 2-way entry"

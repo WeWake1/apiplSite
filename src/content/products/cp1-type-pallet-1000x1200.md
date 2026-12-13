@@ -1,6 +1,6 @@
 ---
 metaTitle: "CP1 Type Pallet 1000 × 1200 × 138 mm | Chemical Pallet"
-metaDescription: "CP1-type chemical pallets 1000 × 1200 × 138 mm built to the standard CP1 layout: 9 top boards, 9 blocks, 3 bottom boards. Made in Bengaluru, ISPM-15 heat treated."
+metaDescription: "CP1-type chemical pallets 1000 × 1200 × 138 mm to the standard CP1 layout: 9 top boards, 9 blocks, 3 bottom boards. Made in Bangalore, ISPM-15 treated."
 summary: "The most widely used chemical pallet format, 1000 × 1200 mm, for sacks, cartons and boxes on automated filling lines."
 highlights:
   - "Standard CP1 dimensions: 1000 × 1200 × 138 mm"

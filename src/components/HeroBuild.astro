@@ -55,8 +55,10 @@ const dims = [
 
 <section class="hb" aria-labelledby="hb-title">
   <div class="hb-text">
-    <h1 id="hb-title">Built board<br />by board.</h1>
-    <p class="hb-lead">Wooden pallets cut, assembled and heat treated in our own Bengaluru plant since {site.founded}.</p>
+    <!-- The H1 carries the main search phrase (owner, 30 Nov 2026); the slogan keeps its look as a paragraph. -->
+    <h1 id="hb-title" class="hb-eyebrow">Wooden Pallet Manufacturer in Bangalore</h1>
+    <p class="hb-slogan">Built board<br />by board.</p>
+    <p class="hb-lead">Wooden pallets cut, assembled and heat treated in our own Bangalore plant since {site.founded}.</p>
   </div>
 
   <div class="hb-stage" style={`aspect-ratio:${W}/${H}`}>
@@ -94,11 +96,23 @@ const dims = [
     margin: 0 auto;
     padding: 3rem 5% 2rem;
   }
-  .hb h1 {
+  .hb .hb-eyebrow {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    line-height: 1.4;
+    color: var(--primary-color);
+    margin: 0 0 0.75rem;
+  }
+  .hb .hb-slogan {
     font-family: var(--font-heading);   /* one of the three places the signature font is kept */
     font-weight: normal;
     font-size: clamp(3rem, 6vw, 5.6rem);
     line-height: 1;
+    letter-spacing: -0.01em;
+    color: var(--primary-color);         /* same as when it was the h1 (global h1 colour) */
     margin: 0 0 1.25rem;
   }
   .hb-lead {

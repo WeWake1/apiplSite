@@ -1,6 +1,6 @@
 ---
 metaTitle: "CP8 Type Pallet 1140 × 1140 mm | 12-Block Container Pallet"
-metaDescription: "CP8-type container pallets 1140 × 1140 × 156 mm with 12 blocks and an open deck centre for containers with a bottom outlet. Made in Bengaluru, ISPM-15 heat treated."
+metaDescription: "CP8-type container pallets 1140 × 1140 × 156 mm with 12 blocks and an open deck centre for bottom-outlet containers. Made in Bangalore, ISPM-15 treated."
 summary: "A 12-block square container pallet with an open deck centre, for large containers that discharge through a bottom outlet."
 highlights:
   - "Standard CP8 dimensions: 1140 × 1140 × 156 mm"

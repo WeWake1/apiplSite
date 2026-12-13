@@ -74,8 +74,12 @@ const business = {
   geo: { '@type': 'GeoCoordinates', latitude: site.geo.lat, longitude: site.geo.lng },
   hasMap: site.mapsUrl,
   openingHours: site.hours.schema,
-  areaServed: ['IN', 'Worldwide'],
-  sameAs: social.map(([, u]) => u),
+  areaServed: [
+    ...site.areaServed.map((name) => ({ '@type': 'State', name, containedInPlace: { '@type': 'Country', name: 'India' } })),
+    { '@type': 'Country', name: 'India' },
+    'Worldwide',
+  ],
+  sameAs: [...site.listings, ...social.map(([, u]) => u)],
 };
 ---
 

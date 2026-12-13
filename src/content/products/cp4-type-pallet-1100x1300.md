@@ -1,6 +1,6 @@
 ---
 metaTitle: "CP4 Type Pallet 1100 × 1300 × 138 mm | Chemical Pallet"
-metaDescription: "CP4-type chemical pallets 1100 × 1300 × 138 mm: 1300 mm deck overhanging a 1200 × 1000 base, 9 blocks, for bagged polymer granules. Made in Bengaluru, ISPM-15 treated."
+metaDescription: "CP4-type chemical pallets 1100 × 1300 × 138 mm: a 1300 mm deck over a 1200 × 1000 base, for bagged polymer granules. Made in Bangalore, ISPM-15 treated."
 summary: "A long 1100 × 1300 mm chemical pallet whose deck overhangs a 1200 × 1000 base, mainly for stacks of bagged goods such as polymer granules."
 highlights:
   - "Standard CP4 dimensions: 1100 × 1300 × 138 mm"

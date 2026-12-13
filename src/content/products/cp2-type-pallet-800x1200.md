@@ -1,6 +1,6 @@
 ---
 metaTitle: "CP2 Type Pallet 800 × 1200 × 138 mm | Chemical Pallet"
-metaDescription: "CP2-type chemical pallets 800 × 1200 × 138 mm on the Euro footprint: 7 top boards, 9 blocks, 3 bottom boards. Built in Bengaluru to the CP2 layout, ISPM-15 treated."
+metaDescription: "CP2-type chemical pallets 800 × 1200 × 138 mm on the Euro footprint: 7 top boards, 9 blocks, 3 bottom boards. Made in Bangalore, ISPM-15 treated."
 summary: "The Euro-footprint chemical pallet, 800 × 1200 mm, with seven top boards for retail-type supply chains."
 highlights:
   - "Standard CP2 dimensions: 800 × 1200 × 138 mm"

@@ -1,6 +1,6 @@
 ---
 metaTitle: "Hardwood 2-Way Pallet 1200 × 1200 mm | 3 Stringers"
-metaDescription: "Hardwood stringer pallet 1200 × 1200 × 144 mm: nine top boards on three solid stringers, three bottom boards, 2-way entry. Stiff and strong for heavy square loads."
+metaDescription: "Hardwood stringer pallet 1200 × 1200 × 144 mm: nine top boards on three solid stringers, three bottom boards, 2-way entry. Strong for heavy square loads."
 summary: "A square 1200 × 1200 mm hardwood stringer pallet: nine top boards on three solid stringers, with three bottom boards."
 highlights:
   - "1200 × 1200 × 144 mm, 2-way entry, flush"

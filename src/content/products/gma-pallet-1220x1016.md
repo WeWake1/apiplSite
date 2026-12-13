@@ -1,6 +1,6 @@
 ---
 metaTitle: "GMA Pallet 48 × 40 in (1220 × 1016 mm) | Notched Stringers"
-metaDescription: "GMA-style 48 × 40 inch stringer pallet, 1220 × 1016 × 132 mm: three notched stringers for partial 4-way entry. For exports to the USA and Canada, ISPM-15 treated."
+metaDescription: "GMA-style 48 × 40 inch stringer pallet, 1220 × 1016 × 132 mm, with three notched stringers for partial 4-way entry. For USA and Canada exports, ISPM-15."
 summary: "The North American 48 × 40 inch pallet: three stringers with rounded notches for partial 4-way forklift entry."
 highlights:
   - "48 × 40 in (1220 × 1016 × 132 mm)"

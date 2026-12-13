@@ -1,6 +1,6 @@
 ---
 metaTitle: "Industrial Pallet 1200 × 1000, Perimeter Base | Bangalore"
-metaDescription: "Euro-size industrial wooden pallets 1200 × 1000 × 162 mm with a single-layer perimeter base, 4-way entry, chamfered corners and bottom boards. ISPM-15 treated."
+metaDescription: "Euro-size industrial wooden pallets 1200 × 1000 × 162 mm with a perimeter base, 4-way entry, chamfered corners and bottom boards. ISPM-15 heat treated."
 summary: "A heavier 1200 × 1000 mm industrial pallet with a perimeter base that runs smoothly on roller conveyors and spreads heavy loads."
 highlights:
   - "1200 × 1000 × 162 mm, 4-way entry"

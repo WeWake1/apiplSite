@@ -1,6 +1,6 @@
 ---
 metaTitle: "CP5 Type Pallet 760 × 1140 × 138 mm | Chemical Pallet"
-metaDescription: "CP5-type narrow chemical pallets 760 × 1140 × 138 mm for cartons and crates: 7 top boards, flush blocks, square corners. Made in Bengaluru, ISPM-15 heat treated."
+metaDescription: "CP5-type narrow chemical pallets 760 × 1140 × 138 mm for cartons and crates: 7 top boards, flush blocks, square corners. Bangalore-made, ISPM-15 treated."
 summary: "The narrow 760 × 1140 mm container pallet for cartons, crates and smaller packs."
 highlights:
   - "Standard CP5 dimensions: 760 × 1140 × 138 mm"

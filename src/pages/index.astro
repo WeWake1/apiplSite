@@ -33,6 +33,7 @@ const galleryImgs = await Promise.all(gallery.map(async ([src, alt]) => ({ img: 
 
 const faqs = [
   { q: 'Where is Ambica Patterns located?', a: 'Our factory is at No. 6/7, Hesarghatta Main Road, near Chikkabanavara Railway Station, Bengaluru 560090, Karnataka.' },
+  { q: 'Do you deliver outside Bangalore?', a: 'Yes. We deliver across South India: Karnataka, Tamil Nadu (including Chennai, Hosur and Coimbatore), Telangana (Hyderabad), Andhra Pradesh and Kerala.' },
   { q: 'Do you make pallets in custom sizes?', a: 'Yes. Send your product size, load weight and handling method and we will propose a design and quote.' },
   { q: 'Are your pallets suitable for export?', a: `Yes. We run a registered ISPM-15 heat-treatment facility (${site.ippc}) and stamp export pallets with the IPPC mark "${site.ippc} HT".` },
   { q: 'Do you make EPAL pallets?', a: 'We do not hold an EPAL licence. We build Euro-size and CP-type pallets to the standard dimensions and layouts, marked with our ISPM-15 stamp instead of EPAL marks.' },
@@ -41,7 +42,7 @@ const faqs = [
 
 <Base
   title="Wooden Pallet Manufacturer in Bangalore | Ambica Patterns"
-  description={`Ambica Patterns makes wooden pallets in Bengaluru since ${site.founded}: Euro-size, CP1-CP9 type, GMA, pinewood and hardwood pallets and pallet collars. ISPM-15 heat treatment ${site.ippc}, ISO 9001.`}
+  description={`Wooden pallet manufacturer in Bangalore since ${site.founded}: custom pinewood, Euro, CP, GMA and hardwood pallets, ISPM-15 heat treated. Delivery across South India.`}
   image={hero.src}
   active="home"
 >

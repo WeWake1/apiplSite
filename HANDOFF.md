@@ -220,7 +220,7 @@ Cloning Pallet Euro into a folder called `palletEuroSite` keeps the same layout 
 
 We work through `docs/seo-plan/` one step at a time. For each step: explain it, do it, verify it, record it here. The owner wants to understand each step in depth, so explain the why, not just the how.
 
-| # | Step | Status (updated 29 Nov 2026) | Evidence / notes |
+| # | Step | Status (updated 13 Dec 2026) | Evidence / notes |
 |---|---|---|---|
 | 1 | One official address: https://ambicapatterns.com | Done, verified | The www, http and .in addresses and the old `.html` pages all 301 to the matching .com page (checked with curl). `http://ambicapatterns.in` takes 2 hops (Hostinger forces HTTPS first), which is fine. The live site matches the latest build. |
 | 1b | Sitemap in Search Console | Done, verified | `sitemap.xml` shows "Success" with 44 discovered pages, which is every page (404 and thank-you are left out on purpose). |
@@ -229,7 +229,7 @@ We work through `docs/seo-plan/` one step at a time. For each step: explain it, 
 | 2b | Bing Webmaster Tools (also feeds ChatGPT search and DuckDuckGo) | Done (owner, 20 Nov) | Imported from GSC. Recommendations (29 Nov): IndexNow (proposed), missing description on old `/about.html` (redirects now; clears on rescan), few backlinks (steps 7 and 10). |
 | 3 | Technical audit of the live site | Done (21 Nov) | 404s, quote links, designer noindex, font CLS (product pages now Performance 100, CLS 0), contrast, sitemap lastmod. Details in the 11–21 Nov sections below. |
 | 4 | Keyword research | Done, draft (29 Nov) | `docs/seo-plan/keyword-research/keyword-map.md`, `questions-and-guides.md`, `content-roadmap.md`. Google Keyword Planner volumes still optional (owner would need a Google Ads account). |
-| 5 | On-page optimisation against the keywords | Next | Content roadmap, phase 1: "Bangalore" in titles, home H1, descriptions ≤150, South India `areaServed`, `sameAs`, founding year. |
+| 5 | On-page optimisation against the keywords | Phase 1 built 30 Nov, **NOT committed or live** (checked 13 Dec) | Content roadmap, phase 1: "Bangalore" in titles, home H1, descriptions ≤150, South India `areaServed`, `sameAs`, founding year. |
 | 6 | Google Business Profile | Audited (29 Nov) | 4.5★ (11), 9,179 views, links to the .com. **Its phone (91102 80274) differs from the website**; the name has "(INDIA)". See `docs/seo-plan/listings-audit.md`. |
 | 7 | Listings (IndiaMART, JustDial, TradeIndia, Bing Places, Apple Business Connect) | Audited (29 Nov) | `docs/seo-plan/listings-audit.md`. None of IndiaMART, Justdial or TradeIndia links to the website. IndiaMART has a "Euro Epal Pallets" product, boxes and crates, and generic About text. Justdial main category = wooden packaging box. Founding year 1991/2000/2001 conflicts. |
 | 8 | Reviews routine | To do | |
@@ -402,3 +402,37 @@ Zip: `deploy/ambica-site-2026-11-11-1410.zip`.
   1. checks `window.gtag` live;
   2. runs `tools/deploy/indexnow.sh --all` once;
   3. requests indexing for the home and About pages (year change).
+
+### 30 November 2026: after-upload checks, Google Ads, step 5 phase 1
+
+- **The 29 Nov zip is live:** `window.gtag` works, the IndexNow key file is served, founded 2000 (26+ years).
+- **IndexNow:** `tools/deploy/indexnow.sh --all` sent 44 URLs, HTTP 202 (accepted).
+- **GA4:**
+  - Claude sent one of each lead event from the live contact page: real click handlers for WhatsApp, phone and email (navigation prevented), and `generate_lead` via `gtag` with `form: setup-test`. The real form was not submitted (it would email sales).
+  - All 4 show in Realtime. They aren't yet in Admin → Events → Recent events (takes up to 24 h), so they can't be starred yet. Memory: `pending-ga4-key-events`.
+- **Search Console:**
+  - indexing requested for `/` and `/about/` (founding year changed);
+  - Overview: **46 web search clicks; 33 pages indexed** (was 14), 32 not indexed.
+- **Google Ads:**
+  - Account 308-677-8166 exists, created from the Business Profile, but it's stuck in the simplified ("smart") campaign wizard: `/aw/signup/mobile/...`. Every URL, including Keyword Planner, redirects back into it, and there's no Expert Mode link.
+  - Finishing the wizard would create a paid campaign and billing, so Claude stopped.
+  - **The owner chose to skip Google volumes.** Don't complete that wizard.
+- **Step 5 phase 1 (owner approved "proceed with all findings"):**
+  - "Bangalore" in every title that named the city (contact, about, products index; category and product descriptions). Body text keeps Bengaluru where it reads naturally.
+  - **Home H1:** now a small blue eyebrow "Wooden Pallet Manufacturer in Bangalore" (`.hb-eyebrow`). The slogan "Built board by board." is a `<p class="hb-slogan">` with the old H1 look (ITC Anna, primary colour, -0.01em letter spacing). Checked on desktop and at 390 px.
+  - **Lengths:** all 44 titles ≤60 and descriptions ≤155. 28 product descriptions were rewritten without losing facts; categories, guides and the quality page were trimmed.
+  - **Schema:**
+    - `site.areaServed` lists the 5 South Indian states (State, containedInPlace India), plus India and Worldwide;
+    - `site.listings` feeds `sameAs`: GBP `maps?cid=5301188135271133752`, IndiaMART, TradeIndia, Justdial. These are separate from the footer `social` icons.
+  - **Home FAQ:** added "Do you deliver outside Bangalore?" (South India, with cities).
+  - **Zip:** `deploy/ambica-site-2026-11-30-1121.zip` was built *before* the owner committed. Commit, then `npm run deploy:zip` again so the sitemap lastmod shows 30 Nov for the changed pages. After upload: `tools/deploy/indexnow.sh --all`, and request indexing for `/`.
+- **Next:** phase 2 (new pages: heat-treated export pallets, used EPAL pallets, custom pallets, plastic pallets) and the first guides. For each page, Claude drafts from confirmed facts and the owner approves the wording.
+
+### 13 December 2026: status check after a two-week break
+
+- **Live site = the 29 Nov zip** (`ambica-site-2026-11-29-1948.zip`): Analytics fix, IndexNow key, founded 2000.
+  - Checked live: the contact title still says "Bengaluru", `areaServed` is still `["IN","Worldwide"]`, and the sitemap dates stop at 21 Nov.
+- **The 30 Nov step 5 phase 1 work** (39 files: titles, descriptions, home H1, areaServed, sameAs, delivery FAQ) is **still uncommitted on the owner's Mac** and was never uploaded.
+  - `deploy/ambica-site-2026-11-30-1121.zip` was built before a commit, so its sitemap dates are wrong; don't upload it.
+  - **To ship:** the owner commits → Claude runs `npm run deploy:zip` → the owner uploads → Claude runs `tools/deploy/indexnow.sh --all` and requests indexing for `/` in GSC.
+- **Not checkable today:** GA4 key events and Search Console numbers. The Chrome extension isn't connected in this session.

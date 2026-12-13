@@ -1,6 +1,6 @@
 ---
 metaTitle: "CP9 Type Pallet 1140 × 1140 mm | Casks & FIBC Pallet"
-metaDescription: "CP9-type square pallets 1140 × 1140 × 156 mm with a two-layer base for casks and FIBC bulk bags: 9 top boards, 9 blocks. Made in Bengaluru, ISPM-15 heat treated."
+metaDescription: "CP9-type square pallets 1140 × 1140 × 156 mm with a two-layer base for casks and FIBC bulk bags: 9 top boards, 9 blocks. Bangalore-made, ISPM-15 treated."
 summary: "A square 1140 × 1140 mm container pallet with a two-layer base, for casks and flexible bulk containers (FIBCs)."
 highlights:
   - "Standard CP9 dimensions: 1140 × 1140 × 156 mm"

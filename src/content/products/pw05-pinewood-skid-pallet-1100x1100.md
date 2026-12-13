@@ -1,6 +1,6 @@
 ---
 metaTitle: "Pinewood Skid Pallet 1100 × 1100 mm | 2-Way, Single Face"
-metaDescription: "Pinewood skid pallet 1100 × 1100 × 130 mm: seven deck boards on three solid runners, 2-way entry, no bottom deck. Economical for machinery and one-way shipments."
+metaDescription: "Pinewood skid pallet 1100 × 1100 × 130 mm: seven deck boards on three solid runners, 2-way entry, no bottom deck. Low-cost for machinery and one-way loads."
 summary: "An economical 2-way skid: seven deck boards on three solid runners, with no bottom deck."
 highlights:
   - "1100 × 1100 × 130 mm, single face, flush"

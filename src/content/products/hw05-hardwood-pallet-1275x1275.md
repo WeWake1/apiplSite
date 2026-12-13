@@ -1,6 +1,6 @@
 ---
 metaTitle: "Hardwood Pallet 1275 × 1275 mm | Chamfered, Heavy-Duty"
-metaDescription: "Large hardwood block pallet 1275 × 1275 × 161 mm with 20 mm chamfered corners and a chamfered perimeter base. 4-way entry for heavy machinery and bulk loads."
+metaDescription: "Large hardwood block pallet 1275 × 1275 × 161 mm with 20 mm chamfered corners and a chamfered perimeter base. 4-way, for heavy machinery and bulk loads."
 summary: "Our largest block pallet: 1275 × 1275 mm hardwood, with chamfered corners and a chamfered perimeter base."
 highlights:
   - "1275 × 1275 × 161 mm, 4-way entry"

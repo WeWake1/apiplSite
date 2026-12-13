@@ -1,6 +1,6 @@
 ---
 metaTitle: "CP7 Type Pallet 1300 × 1100 × 156 mm | Two-Layer Base"
-metaDescription: "CP7-type chemical pallets 1300 × 1100 × 156 mm, the largest CP format, with a two-layer base of 3 + 5 boards. 22 boards, 9 blocks. Made in Bengaluru, ISPM-15 treated."
+metaDescription: "CP7-type chemical pallets 1300 × 1100 × 156 mm, the largest CP size, with a two-layer base of 3 + 5 boards, 9 blocks. Made in Bangalore, ISPM-15 treated."
 summary: "The largest CP format, 1300 × 1100 mm, with a two-layer base for big layers of bagged bulk goods."
 highlights:
   - "Standard CP7 dimensions: 1300 × 1100 × 156 mm"

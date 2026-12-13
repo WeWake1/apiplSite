@@ -1,6 +1,6 @@
 ---
 metaTitle: "Pinewood Pallet 1120 × 1120 mm | 4-Way Square Pallet"
-metaDescription: "Square 4-way pinewood block pallet 1120 × 1120 × 130 mm with 7 top boards and 9 blocks, for drums and bulk bags. Made in Bengaluru; ISPM-15 heat treatment available."
+metaDescription: "Square 4-way pinewood block pallet 1120 × 1120 × 130 mm with 7 top boards and 9 blocks, for drums and bulk bags. Made in Bangalore, ISPM-15 on request."
 summary: "A square 1120 × 1120 mm pinewood block pallet that can be picked up from any side."
 highlights:
   - "1120 × 1120 × 130 mm, 4-way entry"

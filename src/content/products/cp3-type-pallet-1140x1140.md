@@ -1,6 +1,6 @@
 ---
 metaTitle: "CP3 Type Pallet 1140 × 1140 mm | Drum & Octabin Pallet"
-metaDescription: "CP3-type square pallets 1140 × 1140 × 138 mm for drums, casks and octabins: 9 top boards, 9 blocks, 3 bottom boards. Made in Bengaluru, ISPM-15 heat treated."
+metaDescription: "CP3-type square pallets 1140 × 1140 × 138 mm for drums, casks and octabins: 9 top boards, 9 blocks, 3 bottom boards. Made in Bangalore, ISPM-15 treated."
 summary: "The square 1140 × 1140 mm container pallet, sized for four 200-litre drums or one octabin."
 highlights:
   - "Standard CP3 dimensions: 1140 × 1140 × 138 mm"

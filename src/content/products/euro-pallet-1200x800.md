@@ -1,6 +1,6 @@
 ---
-metaTitle: "Euro-Size Pallet 1200 × 800 × 144 mm | Manufacturer Bangalore"
-metaDescription: "Euro-size wooden pallets 1200 × 800 × 144 mm built to the Euro pallet construction: 4-way, chamfered corners and bottom boards, ISPM-15 heat treated. Made in Bengaluru."
+metaTitle: "Euro-Size Pallet 1200 × 800 × 144 mm | Made in Bangalore"
+metaDescription: "Euro-size wooden pallets 1200 × 800 × 144 mm built to the Euro pallet design: 4-way, chamfered corners and bottom boards, ISPM-15 heat treated. Bangalore."
 summary: "The 1200 × 800 mm Euro footprint with the familiar Euro pallet construction: 4-way entry, chamfered corners and chamfered bottom edge boards, heat treated for export."
 highlights:
   - "Built to the Euro pallet dimensions: 1200 × 800 × 144 mm"

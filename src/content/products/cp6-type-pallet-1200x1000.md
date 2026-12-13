@@ -1,6 +1,6 @@
 ---
 metaTitle: "CP6 Type Pallet 1200 × 1000 × 156 mm | Two-Layer Base"
-metaDescription: "CP6-type chemical pallets 1200 × 1000 × 156 mm with a two-layer base for bagged bulk materials: 11 top boards, 20 boards, 9 blocks. Made in Bengaluru, ISPM-15 treated."
+metaDescription: "CP6-type chemical pallets 1200 × 1000 × 156 mm with a two-layer base for bagged bulk materials, 9 blocks. Made in Bangalore, ISPM-15 heat treated."
 summary: "A 1200 × 1000 mm chemical pallet with a two-layer base, for heavy stacks of bagged bulk materials."
 highlights:
   - "Standard CP6 dimensions: 1200 × 1000 × 156 mm"

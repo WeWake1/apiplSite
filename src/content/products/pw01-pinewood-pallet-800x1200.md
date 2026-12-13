@@ -1,6 +1,6 @@
 ---
 metaTitle: "Pinewood Pallet 800 × 1200 mm | 4-Way Block Pallet"
-metaDescription: "4-way pinewood block pallet 800 × 1200 × 130 mm: 5 top boards, 9 blocks, 3 bottom boards. A lighter Euro-footprint pallet made in Bengaluru; ISPM-15 treatment available."
+metaDescription: "4-way pinewood block pallet 800 × 1200 × 130 mm: 5 top boards, 9 blocks, 3 bottom boards. A lighter Euro-footprint pallet, Bangalore-made. ISPM-15 option."
 summary: "A lighter, economical 4-way pinewood block pallet on the 800 × 1200 mm Euro footprint."
 highlights:
   - "800 × 1200 × 130 mm, 4-way entry"

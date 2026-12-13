@@ -1,6 +1,6 @@
 ---
 metaTitle: "Pinewood Pallet 1100 × 1100 mm | 4-Way, Chamfered Base"
-metaDescription: "4-way pinewood block pallet 1100 × 1100 × 146 mm with a perimeter base and chamfered bottom boards for easy pallet-truck entry. Made in Bengaluru; ISPM-15 available."
+metaDescription: "4-way pinewood block pallet 1100 × 1100 × 146 mm with a perimeter base and chamfered bottom boards for pallet-truck entry. Bangalore-made, ISPM-15 option."
 summary: "A square 4-way block pallet with a perimeter base whose outer bottom boards are chamfered for hand pallet trucks."
 highlights:
   - "1100 × 1100 × 146 mm, 4-way entry"

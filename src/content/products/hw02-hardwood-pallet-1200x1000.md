@@ -1,6 +1,6 @@
 ---
 metaTitle: "Hardwood Pallet 1200 × 1000 mm | 4-Way, Chamfered Base"
-metaDescription: "Hardwood block pallet 1200 × 1000 × 161 mm with wide 150 mm cross boards and chamfered bottom boards for pallet trucks. 4-way entry; ISPM-15 heat treatment available."
+metaDescription: "Hardwood block pallet 1200 × 1000 × 161 mm with wide 150 mm cross boards and chamfered bottom boards for pallet trucks. 4-way, ISPM-15 on request."
 summary: "A 1200 × 1000 mm hardwood block pallet with wide cross boards and chamfered outer bottom boards."
 highlights:
   - "1200 × 1000 × 161 mm, 4-way entry"

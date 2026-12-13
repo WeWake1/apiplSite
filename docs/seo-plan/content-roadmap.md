@@ -11,7 +11,7 @@ This brings together the keyword map (`keyword-research/keyword-map.md`), the qu
 
 Pace: about 2–4 pages per session. Commercial pages come before guides, because they bring enquiries directly.
 
-## Phase 1, step 5: fix the existing 44 pages (next session)
+## Phase 1, step 5: fix the existing 44 pages (**done 30 Nov 2026**; live after upload)
 - **Titles and headings:** use "Bangalore" (82 vs 8 in business searches) and buyer words (manufacturer, supplier, bulk, export).
 - **Home H1:** add a keyword, e.g. "Wooden Pallet Manufacturer in Bangalore". The slogan stays as a sub-line.
 - **Descriptions:** trim 161–182 characters to about 150, each with its main keyword.

@@ -1,6 +1,6 @@
 ---
 metaTitle: "Wooden Pallet Collar 1200 × 800 mm | Hinged, Folds Flat"
-metaDescription: "Hinged wooden pallet collars 1200 × 800 × 195 mm that turn a Euro-size pallet into a stackable crate and fold flat when empty. Made in Bengaluru; ISPM-15 available."
+metaDescription: "Hinged wooden pallet collars 1200 × 800 × 195 mm: turn a Euro-size pallet into a stackable crate, fold flat when empty. Bangalore-made, ISPM-15 option."
 summary: "Hinged wooden collars that turn a 1200 × 800 mm pallet into a stackable crate, and fold flat when empty."
 highlights:
   - "1200 × 800 × 195 mm per collar"

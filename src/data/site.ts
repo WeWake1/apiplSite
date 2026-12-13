@@ -8,7 +8,7 @@ export const site = {
   tagline: 'Perfection is Our Habit !!',
   founded: 2000, // owner, 29 Nov 2026 (matches IndiaMART); the Pvt Ltd company was incorporated in 2010
   description:
-    'Wooden pallet manufacturer in Bengaluru since 2000: Euro-size and CP-type pallets, GMA, pinewood and hardwood pallets and pallet collars. ISPM-15 heat treatment (IN-083), ISO 9001, PEFC / FSC.',
+    'Wooden pallet manufacturer in Bangalore since 2000: Euro-size and CP-type pallets, GMA, pinewood and hardwood pallets and pallet collars. ISPM-15 heat treatment (IN-083), ISO 9001, PEFC / FSC.',
 
   address: {
     street: 'No. 6/7, Hesarghatta Main Road, Near Railway Station, Chikkabanavara',
@@ -39,6 +39,18 @@ export const site = {
 
   // Plant protection registration printed in the ISPM-15 mark on every heat-treated pallet
   ippc: 'IN-083',
+
+  // Where Ambica delivers (owner, 29 Nov 2026): all of South India. Used in structured data (areaServed).
+  areaServed: ['Karnataka', 'Tamil Nadu', 'Telangana', 'Andhra Pradesh', 'Kerala'],
+
+  // Official listings of this company on other sites (structured data sameAs only, not footer icons).
+  // Google uses these to connect the website with the Business Profile and directories. Checked 29 Nov 2026.
+  listings: [
+    'https://www.google.com/maps?cid=5301188135271133752',
+    'https://www.indiamart.com/ambicapatterns/',
+    'https://www.tradeindia.com/ambica-patterns-india-private-limited-2939045/',
+    'https://www.justdial.com/Bangalore/Ambica-Patterns-India-Pvt-Ltd-Near-Chikbanavara-Railway-Station-Chikbanavara/080PXX80-XX80-100409144938-C4L1_BZDET',
+  ],
 
   // TODO(owner): add profile URLs to show the icons in the footer
   social: {

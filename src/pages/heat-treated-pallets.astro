@@ -1,0 +1,72 @@
+---
+import OfferPage from '../layouts/OfferPage.astro';
+import { site } from '../data/site';
+import imgStamp from '../assets/brand/ippc-mark-in-083-ht.webp';
+
+const faqs = [
+  { q: 'Are your pallets ISPM-15 compliant?', a: `Yes. Every pallet we make for export is heat treated in our registered chamber and stamped "${site.ippc} HT" with the IPPC symbol. For pallets that stay in India you can choose treated or untreated.` },
+  { q: `What does "${site.ippc} HT" mean?`, a: `IN is the country code for India, 083 is our registration number with the plant protection authority, and HT means heat treated. Customs officers read this mark to check that the pallet was treated.` },
+  { q: 'Do you give a heat-treatment certificate?', a: 'Yes. Every order of heat-treated pallets comes with our certificate, which you can file with your export documents.' },
+  { q: 'How long does heat treatment stay valid?', a: 'ISPM-15 does not set an expiry date. A treated and stamped pallet stays compliant as long as it is not repaired or rebuilt. If boards are replaced, the new wood has to be treated too, and if much of the pallet is replaced it must be treated and stamped again. Some importers set their own rules, so check with your buyer if a shipment will wait a long time.' },
+  { q: 'Which countries need heat-treated pallets?', a: 'Almost every country that trades internationally, including the EU, the USA, Canada, Australia, China, Japan and the Gulf states. If you are unsure about a destination, ask us.' },
+  { q: 'Heat treatment or fumigation: which do I need?', a: 'Most buyers now ask for heat treatment (HT), because it leaves no chemicals in the wood. Methyl bromide fumigation (MB) is being phased out and is banned inside the EU. We offer both, so follow what your buyer or their country asks for.' },
+  { q: 'Can you heat treat pallets or wood we already have?', a: 'No. We only treat the pallets we make, so we can stand behind every stamp.' },
+];
+---
+
+<OfferPage
+  title="Heat Treated Pallets for Export, ISPM-15 IN-083 | Bangalore"
+  description="ISPM-15 heat treated wooden pallets for export, made and treated in-house in Bangalore (IN-083). Euro-size, CP, GMA and custom sizes, stamped IN-083 HT."
+  h1="Heat-Treated Export Pallets"
+  tagline="Made in our own factory, heat treated in our own registered chamber and stamped before they leave. Ready for customs, from one supplier."
+  serviceName="ISPM-15 heat-treated export pallets"
+  image={imgStamp}
+  imageAlt={`ISPM-15 mark ${site.ippc} HT with the IPPC wheat-ear symbol on the corner block of a wooden pallet`}
+  faqs={faqs}
+  related={['euro-pallet-1200x800', 'gma-pallet-1220x1016', 'cp1-type-pallet-1000x1200']}
+  relatedHeading="Popular Export Pallets"
+  whatsappText="Hello Ambica Patterns, I would like a quote for heat-treated export pallets."
+  cta={{ title: 'Shipping Soon?', text: 'Send us the pallet size, quantity and destination country. We reply with a quote within one working day.', label: 'Request a Quote' }}
+>
+  <p>Every wooden pallet that leaves India has to meet <strong>ISPM-15</strong>, the international rule against carrying pests in packaging wood. We make export pallets in our own factory in Bangalore, heat treat them in our own registered chamber ({site.ippc}) and stamp them before they leave. You get pallets that are ready for customs in one order, from one supplier.</p>
+
+  <h2>What You Get</h2>
+  <ul>
+    <li><strong>Treated in-house.</strong> Our heat-treatment chamber is registered with India's plant protection authority under the number {site.ippc}. There is no waiting for an outside chamber and no gap in the paperwork.</li>
+    <li><strong>Treated to the standard.</strong> The wood is debarked. Probes go into the core of the thickest pieces, and the core is held at 56 °C or more for at least 30 minutes. Every cycle is recorded.</li>
+    <li><strong>Marked on two sides.</strong> Each pallet carries the IPPC wheat-ear symbol with "{site.ippc} HT" on two opposite sides, where customs officers look for it.</li>
+    <li><strong>A certificate with every order.</strong> Each order comes with our heat-treatment certificate, ready for your shipping documents.</li>
+    <li><strong>Any pallet we make.</strong> Euro-size, CP-type, GMA, pinewood and hardwood pallets, collars, and <a href="/custom-pallets/">custom sizes</a> built to your drawing or load.</li>
+    <li><strong>Fumigation if your buyer asks for it.</strong> Some importers still ask for methyl bromide fumigation. We can fumigate and issue a fumigation certificate.</li>
+  </ul>
+
+  <h2>Which Pallet for Which Destination</h2>
+  <table>
+    <thead><tr><th>Shipping to</th><th>Usual choice</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Europe</td><td><a href="/products/euro-pallets/euro-pallet-1200x800/">Euro-size pallet 1200 × 800</a> or <a href="/products/euro-pallets/">1200 × 1000</a></td><td>Fits European racking and trucks</td></tr>
+      <tr><td>USA and Canada</td><td><a href="/products/gma-pallets/gma-pallet-1220x1016/">GMA pallet 1220 × 1016 (48 × 40 in)</a></td><td>The standard North American footprint</td></tr>
+      <tr><td>Chemicals, paints, polymers (any country)</td><td><a href="/products/cp-pallets/">CP-type pallets</a></td><td>Sized for drums, bags and IBCs</td></tr>
+      <tr><td>Machines and heavy parts</td><td><a href="/products/hardwood-pallets/">Hardwood pallets</a> or custom skids</td><td>Higher loads, custom footprints</td></tr>
+      <tr><td>Anywhere, best container fit</td><td><a href="/products/pinewood-pallets/">Pinewood pallets</a> in a <a href="/custom-pallets/">custom size</a></td><td>Sized to your carton and container</td></tr>
+    </tbody>
+  </table>
+  <p>A note on Europe: our Euro-size pallets are built to the Euro dimensions, but they are <strong>not EPAL pallets</strong> and do not carry the EPAL mark. If your buyer asks specifically for EPAL-marked pallets, see our <a href="/used-epal-pallets/">used EPAL pallets</a> or talk to us.</p>
+
+  <h2>How Ordering Works</h2>
+  <ol>
+    <li><strong>Tell us</strong> the pallet size (or your carton size), quantity, load per pallet and destination country.</li>
+    <li><strong>Get a quote</strong> within one working day.</li>
+    <li><strong>We build, treat and stamp</strong> the pallets at our plant in Chikkabanavara, Bangalore.</li>
+    <li><strong>We deliver</strong> to your factory or packing site anywhere in South India, or to the port or container depot when you need it, with the heat-treatment certificate.</li>
+  </ol>
+  <p><strong>How fast?</strong> It depends on the quantity, but urgent orders can be built, treated and ready within a few days. Tell us your shipping date when you ask for a quote.</p>
+  <p><strong>How many?</strong> Most export orders are 50 pallets or more, but there is no strict minimum. If you need fewer, ask us.</p>
+
+  <h2>Also for Exporters</h2>
+  <ul>
+    <li><strong>Seaworthy packing:</strong> we pack machines and heavy cargo on treated pallets and skids, ready for sea freight. (We do not make wooden boxes or crates.)</li>
+    <li><strong>Stretch wrapping:</strong> pallets can be supplied stretch-wrapped, with your boxes already on them.</li>
+    <li><strong>Certificates:</strong> copies of our ISPM-15 registration, ISO 9001 certificate and PEFC / FSC chain-of-custody certificate on request. See <a href="/quality-certifications/">Quality &amp; Certifications</a>, or read our <a href="/guides/ispm-15-heat-treatment/">ISPM-15 guide</a> for the rules in detail.</li>
+  </ul>
+</OfferPage>

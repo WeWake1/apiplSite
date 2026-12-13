@@ -1,0 +1,61 @@
+---
+import OfferPage from '../layouts/OfferPage.astro';
+
+const faqs = [
+  { q: 'Are these genuine EPAL pallets?', a: 'Yes. Each one carries the original EPAL marks from the licensed manufacturer that made it. We do not make new EPAL pallets ourselves; our new pallets are Euro-size pallets without the EPAL mark.' },
+  { q: 'What is the difference between an EPAL pallet and a Euro pallet?', a: '"Euro pallet" usually means the 1200 × 800 mm size. An EPAL pallet is a Euro pallet made by a manufacturer licensed by the European Pallet Association, to its rules, and marked "EPAL". EPAL pallets can be exchanged in European pallet pools; unmarked Euro-size pallets cannot.' },
+  { q: 'Can used EPAL pallets be used for export?', a: 'Yes, if you want to. EPAL pallets are heat treated to ISPM-15 and stamped with the IPPC mark when they are made. Tell us the pallets are for export and we will check the marks before dispatch.' },
+  { q: 'Do you repair used pallets?', a: 'Yes. We replace damaged boards and blocks so used pallets can go back into service safely.' },
+  { q: 'How much cheaper are used pallets?', a: 'Much cheaper than new. The exact price depends on the condition and the quantity: heavily used pallets cost less, lightly used ones a little more. Ask us for a quote.' },
+  { q: 'Do you buy old pallets?', a: 'Yes. We buy used imported EPAL pallets and collect them from your site, usually with no minimum quantity. We also collect scrap pallets.' },
+];
+---
+
+<OfferPage
+  title="Used EPAL Pallets in Bangalore | Second-Hand & Refurbished"
+  description="Used, second-hand and refurbished EPAL pallets in Bangalore: genuine 1200 × 800 EPAL Euro pallets, checked and repaired. Delivery across South India."
+  h1="Used EPAL Pallets"
+  tagline="Genuine EPAL Euro pallets, used, checked and ready to work again. Usually in stock, and much cheaper than new."
+  serviceName="Used, second-hand and refurbished EPAL pallets"
+  faqs={faqs}
+  related={['euro-pallet-1200x800', 'euro-industrial-pallet-1200x1000', 'pallet-collar-1200x800']}
+  relatedHeading="New Pallets and Collars in the Same Sizes"
+  whatsappText="Hello Ambica Patterns, I would like a quote for used EPAL pallets."
+  cta={{ title: 'Need Pallets This Week?', text: 'Used EPAL pallets are usually in stock. Tell us the quantity and where to deliver.', label: 'Request a Quote' }}
+>
+  <p>A good used EPAL pallet does the same job as a new one in your warehouse or truck, for much less money. We check and repair them at our plant in Bangalore and deliver across South India.</p>
+
+  <h2>What You Get</h2>
+  <ul>
+    <li><strong>Genuine EPAL pallets.</strong> Every pallet carries the original EPAL marks on its blocks. They were made by licensed EPAL manufacturers; we resell them.</li>
+    <li><strong>Checked one by one.</strong> We check every pallet and replace any damaged board or block before it goes out.</li>
+    <li><strong>Priced by condition.</strong> Heavily used pallets cost less; lightly used ones a little more. Tell us what you need them for, and we will match the condition to your job and budget.</li>
+    <li><strong>The standard size.</strong> 1200 × 800 × 144 mm, 4-way entry, made for European racking, trucks and pallet pools.</li>
+    <li><strong>Usually in stock.</strong> The pallets are already made, so we can deliver as soon as you need them.</li>
+  </ul>
+
+  <h2>Used or New?</h2>
+  <table>
+    <thead><tr><th></th><th>Used EPAL pallet</th><th>New Euro-size pallet from Ambica</th></tr></thead>
+    <tbody>
+      <tr><td>Size</td><td>1200 × 800 mm</td><td>1200 × 800 mm (also 1200 × 1000)</td></tr>
+      <tr><td>EPAL mark</td><td>Yes, original</td><td><strong>No.</strong> Built to the Euro dimensions, not EPAL-licensed</td></tr>
+      <tr><td>Look</td><td>Used; colour and wear vary</td><td>Fresh timber</td></tr>
+      <tr><td>Price</td><td>Much lower</td><td>Higher</td></tr>
+      <tr><td>For export</td><td>Yes: heat treated and stamped when made</td><td>Yes: heat treated by us, stamped IN-083 HT</td></tr>
+      <tr><td>Delivery</td><td>Usually from stock</td><td>Made to order</td></tr>
+      <tr><td>Best for</td><td>Warehouses, internal use, customers who need the EPAL mark</td><td>Customers who want new pallets, or other sizes</td></tr>
+    </tbody>
+  </table>
+  <p>Need new pallets instead? See our <a href="/products/euro-pallets/">Euro-size pallets</a> or <a href="/custom-pallets/">custom pallets</a>.</p>
+
+  <h2>We Also Buy Used Pallets</h2>
+  <p>Have used pallets piling up? We buy used imported EPAL pallets and collect them from your site, usually with no minimum quantity. We also collect scrap pallets. Send us the quantity and your location on WhatsApp.</p>
+
+  <h2>How Ordering Works</h2>
+  <ol>
+    <li><strong>Tell us</strong> how many pallets you need, what they are for, and where to deliver.</li>
+    <li><strong>Get a quote</strong> within one working day.</li>
+    <li><strong>We deliver</strong> anywhere in South India, usually straight from stock.</li>
+  </ol>
+</OfferPage>

@@ -1,0 +1,60 @@
+---
+import OfferPage from '../layouts/OfferPage.astro';
+import { site } from '../data/site';
+import { mainImage, productBySlug } from '../lib/catalog';
+
+const hero = mainImage(productBySlug['pw03-pinewood-pallet-1120x1120']);
+const faqs = [
+  { q: 'Can you copy a pallet we already use?', a: 'Yes. Send us photos with measurements, or a sample pallet, and we will match it.' },
+  { q: 'Do you charge for advice?', a: 'No. Our advice is free. Tell us what you ship and how it is handled, and we will recommend the pallet that suits it best. We can also come to your site to see your product and handling for ourselves.' },
+  { q: 'Can I see a sample before the bulk order?', a: 'Yes. We send a drawing of the pallet with our quote, and we can make a sample pallet for you to test before the bulk order.' },
+  { q: 'Do you make small quantities?', a: 'Yes. Most orders are 50 pallets or more, but there is no strict minimum. We can make fewer when you need them.' },
+  { q: 'Can custom pallets be heat treated for export?', a: `Yes. We heat treat in our own registered chamber (${site.ippc}), stamp each pallet "${site.ippc} HT" and give you a certificate with every order.` },
+  { q: '2-way or 4-way: which do I need?', a: '4-way pallets can be picked up from all four sides, which helps in tight warehouses and with hand pallet trucks. 2-way pallets are simpler and often cheaper, and fine when forks always come from the same side.' },
+];
+---
+
+<OfferPage
+  title="Custom Wooden Pallets in Bangalore | Made to Your Size"
+  description="Custom wooden pallets built to any size and load in Bangalore. Kiln-dried pinewood, free advice, drawings and samples, ISPM-15 for export."
+  h1="Custom Wooden Pallets"
+  tagline="Built to your product, your load and your handling. Any size, with free advice from people who have made pallets since 2000."
+  serviceName="Custom wooden pallet manufacturing"
+  image={hero.src}
+  imageAlt={hero.alt}
+  faqs={faqs}
+  related={['pw05-pinewood-skid-pallet-1100x1100', 'pw08-pinewood-pallet-1100x1100-chamfered', 'hw06-hardwood-pallet-1200x1200-full-base']}
+  relatedHeading="Designs to Start From"
+  whatsappText="Hello Ambica Patterns, I would like a quote for custom wooden pallets."
+  cta={{ title: 'Tell Us What You Ship', text: 'Send the product size, weight and how it is handled. We reply with a design and a quote within one working day.', label: 'Request a Quote' }}
+>
+  <p>Most of the pallets we make are built to a customer's own size and load. Tell us what goes on the pallet and how it is handled, and we will design a pallet that fits: no wasted timber, and no overhang in your truck or container.</p>
+
+  <h2>Built Around Your Product</h2>
+  <ul>
+    <li><strong>Any size.</strong> We build to whatever length, width and height your product, carton or container needs.</li>
+    <li><strong>Entry:</strong> 2-way (forks from two sides) or 4-way (from all four sides).</li>
+    <li><strong>Build:</strong> block or stringer construction, open or full-board top deck, and bottom boards in both directions for racking or conveyors.</li>
+    <li><strong>Load:</strong> boards and blocks sized for your weight, from light cartons to heavy machine parts.</li>
+    <li><strong>Finish:</strong> chamfered boards for hand pallet trucks, and <a href="/products/pallet-collars/">pallet collars</a> to turn a pallet into a stackable box.</li>
+    <li><strong>For export:</strong> ISPM-15 heat treated in our own chamber ({site.ippc}), stamped, and supplied with a certificate. See <a href="/heat-treated-pallets/">heat-treated export pallets</a>.</li>
+  </ul>
+
+  <h2>Free Advice, and We Come to You</h2>
+  <p>Not sure what you need? Our advice is free. Tell us what you ship, how much it weighs and how it is moved, and we will recommend the pallet that suits it best. If it helps, we will visit your site to see the product and the handling for ourselves, so the first batch is right.</p>
+
+  <h2>The Wood</h2>
+  <p><strong>Pinewood is our main timber.</strong> It is kiln dried, light and even, and it takes heat treatment well, which is why we use it for most export, FMCG and pharma pallets, and for our <a href="/products/euro-pallets/">Euro-size</a> and <a href="/products/cp-pallets/">CP-type</a> ranges.</p>
+  <p>When a job calls for something else, we also work with <strong>jungle wood, rubberwood, acacia, eucalyptus, neem, mango and babool</strong>, and we sell <strong>plywood</strong> and <strong>compressed wood (presswood)</strong> pallets. Plywood and compressed wood are processed wood, so they do not need ISPM-15 treatment for export. Tell us the load and the destination, and we will recommend the right material.</p>
+
+  <h2>How It Works</h2>
+  <ol>
+    <li><strong>Send us the details:</strong> product size, weight per pallet, how it is handled (forklift, hand pallet truck, racking, conveyor) and where it is going. Or ask us to visit.</li>
+    <li><strong>We send a design and a price</strong> within one working day, with a drawing of the pallet.</li>
+    <li><strong>Try a sample</strong> if you want one, before the bulk order.</li>
+    <li><strong>We build it</strong> at our plant in Chikkabanavara, Bangalore, and heat treat it for export.</li>
+    <li><strong>We deliver</strong> anywhere in South India.</li>
+  </ol>
+  <p><strong>How fast?</strong> We are quick. Tell us the date you need the pallets by, and we will work to it.</p>
+  <p><strong>Repeat orders match.</strong> Every batch is built to the same drawing, so your tenth order matches your first. We have made pallets since 2000 and run an ISO 9001 quality system.</p>
+</OfferPage>

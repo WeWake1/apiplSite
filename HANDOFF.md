@@ -513,3 +513,28 @@ Zip: `deploy/ambica-site-2026-11-11-1410.zip`.
   1. approval of the heat-treated page wording, then build and deploy;
   2. answers to the [ASK] lines;
   3. OK to fix the website field on GBP (http://www → https), which also corrects Bing on its next sync.
+
+### 13 December 2026, evening: four offer pages built (not live), Google Business Profile audit
+
+- **Offer pages built, previewed and waiting for the owner's OK to deploy:**
+  - `/heat-treated-pallets/`, `/custom-pallets/`, `/used-epal-pallets/` and `/plastic-pallets/`.
+  - Shared layout `src/layouts/OfferPage.astro`: blue hero with Quote and WhatsApp buttons, breadcrumb, text, FAQs, 3 related products. Schema: Service (provider = `#business`), FAQPage, BreadcrumbList. No Product schema.
+  - List in `src/data/offers.ts`, which feeds the new footer list "What We Offer" (`Base.astro`) and the sitemap.
+  - CSS: an "Offer pages" block at the end of `legacy.css`.
+  - New links: the ISPM-15 guide's closing line and the quality page's ISPM paragraph now point to `/heat-treated-pallets/`.
+  - Wording uses only the owner's answers. Used EPAL: priced by condition, no grade names, no percentage. Plastic: no "rackable"/"4-way", no brand. Custom: no fixed lead time.
+  - **Commit before the final build**, so the sitemap gets lastmod dates for the new files.
+- **Google Business Profile, found 13 Dec:**
+  - **Website** changed from `http://www.ambicapatterns.com/` to `https://ambicapatterns.com/` (owner approved). Pending Google review (~10 min); Bing follows on its next sync.
+  - **Phone overridden by Google:** the owner had set 98868 37016 as primary; Google made 091102 80274 primary and added 080 2370 0163. Others listed: 99866 00163 and 98868 37016. 81233 29333 (website and signboard) is not on the profile.
+  - **WhatsApp chat link rejected:** `https://wa.me/+919886837016`. The `+` makes it invalid; the correct form is `https://wa.me/919886837016`.
+  - **Description** is still "Best solution for all your pallet needs!!!". A 680-character draft is ready.
+  - **Missing:** no logo; no products; one service ("Pallet Manufacturers"); no opening date.
+  - **Cover photo** is the wall signboard. That's why Google leads with it.
+  - **Owner photos:** about 34, mostly decent warehouse shots. Two look like stock images: the EPAL stamp close-up and the pallet on a blue background, both June 2025, also on the IndiaMART site.
+  - **Bad gallery photos are customer uploads:** feet on a pallet, a blank grey frame, a dusty yard, trucks. The owner can't delete them; they can only be reported.
+  - Files prepared in the session scratchpad (not in the repo): a 720 × 720 logo, a 1600 × 900 cover (`factory-euro-pallet`) and the 11 website photos at 1600 px.
+- **www.ambicapattern.com (no "s"):**
+  - Registered to Ambica Patterns India Pvt Ltd (2021, expires Aug 2027). It's an IndiaMART-hosted mini-site.
+  - It ranks second for the brand and feeds Google Images.
+  - It lists "Euro Epal Pallets" and a stock EPAL-stamp image. Fix it through IndiaMART when there's a login: rename the products, remove the EPAL image, link to ambicapatterns.com. Pointing the domain at the new site would remove the IndiaMART catalogue at that address.

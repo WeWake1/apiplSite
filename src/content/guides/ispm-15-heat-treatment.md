@@ -52,4 +52,4 @@ If a treated pallet is repaired, the new components must also be treated. When a
 
 We run a registered ISPM-15 heat-treatment facility, registration **IN-083**, at our plant in Chikkabanavara, Bengaluru. Export pallets are debarked, heat treated with probes in the core of the thickest pieces, and stamped "IN-083 HT" next to the IPPC symbol on two opposite sides before dispatch. Because treatment happens on site, there is no waiting for a third-party chamber and no gap in the paperwork.
 
-Have a shipment coming up? [Ask us for heat-treated pallets](/contact/) or see our [Euro-size pallets](/products/euro-pallets/), [CP-type pallets](/products/cp-pallets/) and [GMA pallets](/products/gma-pallets/).
+Have a shipment coming up? [See our heat-treated export pallets](/heat-treated-pallets/) or see our [Euro-size pallets](/products/euro-pallets/), [CP-type pallets](/products/cp-pallets/) and [GMA pallets](/products/gma-pallets/).

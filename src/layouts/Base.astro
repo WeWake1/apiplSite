@@ -13,6 +13,7 @@ import JsonLd from '../components/JsonLd.astro';
 import View3D from '../components/View3D.astro';
 import { site, fullAddress, whatsappLink } from '../data/site';
 import { mainImage, productBySlug } from '../lib/catalog';
+import { offers } from '../data/offers';
 import itcAnna from '../fonts/itc-anna.otf?url';
 // The Latin files of the two Poppins weights, fetched early (the same files @fontsource's CSS uses)
 import poppins400 from '@fontsource/poppins/files/poppins-latin-400-normal.woff2?url';
@@ -182,6 +183,10 @@ const business = {
             <div class="licenses-container">
               {site.certifications.map((c) => <a class="license-badge" href="/quality-certifications/">{c.badge}{c.sub && <small>{c.sub}</small>}</a>)}
             </div>
+            <h3 class="footer-guides">What We Offer</h3>
+            <ul class="footer-guide-list">
+              {offers.map((o) => <li><a href={o.path}>{o.name}</a></li>)}
+            </ul>
             <h3 class="footer-guides"><a href="/guides/">Buyer Guides</a></h3>
             <ul class="footer-guide-list">
               {guides.map((g) => <li><a href={`/guides/${g.id}/`}>{g.data.title}</a></li>)}

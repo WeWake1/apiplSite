@@ -1,0 +1,51 @@
+---
+import OfferPage from '../layouts/OfferPage.astro';
+
+const faqs = [
+  { q: 'Do plastic pallets need ISPM-15 heat treatment for export?', a: 'No. ISPM-15 applies only to solid wood packaging, so plastic pallets can be shipped without treatment or stamping.' },
+  { q: 'Are plastic pallets better than wooden pallets?', a: 'Neither is always better. Plastic pallets last longer, are easy to wash and need no export treatment; wooden pallets cost less, come in any size and are easy to repair. Many customers use both, and we supply both.' },
+  { q: 'Do you sell used plastic pallets?', a: 'Yes. Used plastic pallets are usually in stock, in the best condition we can find.' },
+  { q: 'What load can a plastic pallet take?', a: 'It depends on the model. The load a pallet takes standing on the floor is much higher than on warehouse racking. Tell us your load and how the pallets are stored, and we will suggest a suitable pallet.' },
+];
+---
+
+<OfferPage
+  title="Plastic Pallets in Bangalore: New & Used"
+  description="New and used injection-moulded plastic pallets in Bangalore for warehouses, pharma and food. No ISPM-15 needed for export. Delivery across South India."
+  h1="Plastic Pallets"
+  tagline="New and used plastic pallets, alongside our wooden ones. One supplier, one quote, one delivery."
+  serviceName="New and used plastic pallets"
+  faqs={faqs}
+  whatsappText="Hello Ambica Patterns, I would like a quote for plastic pallets."
+  cta={{ title: 'Plastic, Wood or Both?', text: 'Tell us what you ship and how many pallets you need. We reply with a quote within one working day.', label: 'Request a Quote' }}
+>
+  <p>Alongside our wooden pallets, we supply new and used plastic pallets for warehouses, clean industries and export. If you use both, you get one quote and one delivery for both.</p>
+
+  <h2>What We Supply</h2>
+  <ul>
+    <li><strong>New plastic pallets:</strong> injection-moulded pallets in standard sizes.</li>
+    <li><strong>Used plastic pallets:</strong> usually in stock, in the best condition we can find.</li>
+    <li><strong>Fast delivery:</strong> anywhere in South India, as soon as you need them.</li>
+  </ul>
+
+  <h2>Plastic or Wood?</h2>
+  <table>
+    <thead><tr><th></th><th>Plastic pallet</th><th>Wooden pallet</th></tr></thead>
+    <tbody>
+      <tr><td>Hygiene</td><td>Washable and does not absorb moisture. Suits pharma, food and cold stores</td><td>Clean when new; can absorb moisture</td></tr>
+      <tr><td>Export</td><td>No ISPM-15 treatment needed</td><td>Needs ISPM-15 heat treatment (<a href="/heat-treated-pallets/">we do it in-house</a>)</td></tr>
+      <tr><td>Life</td><td>Many trips</td><td>Fewer trips; easy to repair</td></tr>
+      <tr><td>Price</td><td>Higher per pallet</td><td>Lower per pallet</td></tr>
+      <tr><td>Sizes</td><td>Standard sizes from the moulds available</td><td><a href="/custom-pallets/">Any size</a></td></tr>
+      <tr><td>Best for</td><td>Closed loops, clean rooms, repeated use</td><td>One-way shipments, custom sizes, heavy or odd loads</td></tr>
+    </tbody>
+  </table>
+  <p>Not sure which suits you? Tell us what you ship and we will advise honestly. We sell both.</p>
+
+  <h2>How Ordering Works</h2>
+  <ol>
+    <li><strong>Tell us</strong> the size, quantity, load, and whether you want new or used pallets.</li>
+    <li><strong>Get a quote</strong> within one working day.</li>
+    <li><strong>We deliver</strong> anywhere in South India, as soon as you need them.</li>
+  </ol>
+</OfferPage>

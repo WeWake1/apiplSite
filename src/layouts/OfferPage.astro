@@ -1,0 +1,81 @@
+---
+// Shared shell for the offer pages (heat-treated export, custom, used EPAL, plastic): blue hero with the
+// quote and WhatsApp buttons, breadcrumb, the page's own text (slot), FAQs, and optional related pallets.
+// Adds a schema.org Service for the page, provided by the business defined in Base.astro.
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import Base from './Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import Fa from '../components/Fa.astro';
+import ProductCard from '../components/ProductCard.astro';
+import { site, whatsappLink } from '../data/site';
+import type { Faq as FaqItem } from '../data/categories';
+import { mainImage, productBySlug, productUrl, sizeLabel } from '../lib/catalog';
+
+interface Props {
+  title: string; // <title>, 60 characters or fewer
+  description: string; // meta description, 155 characters or fewer
+  h1: string;
+  tagline: string;
+  serviceName: string;
+  image?: ImageMetadata;
+  imageAlt?: string;
+  faqs: FaqItem[];
+  related?: string[]; // product slugs shown as cards at the end
+  relatedHeading?: string;
+  whatsappText: string;
+  cta: { title: string; text: string; label?: string };
+}
+const { title, description, h1, tagline, serviceName, image, imageAlt = '', faqs, related = [], relatedHeading = 'Pallets to Start From', whatsappText, cta } = Astro.props;
+const relatedProducts = related.map((s) => productBySlug[s]).filter(Boolean);
+const service = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: serviceName,
+  serviceType: serviceName,
+  description,
+  url: new URL(Astro.url.pathname, site.url).href,
+  provider: { '@id': `${site.url}/#business` },
+  areaServed: [
+    ...site.areaServed.map((name) => ({ '@type': 'State', name, containedInPlace: { '@type': 'Country', name: 'India' } })),
+    { '@type': 'Country', name: 'India' },
+  ],
+};
+---
+
+<Base title={title} description={description} image={image} cta={cta} whatsappText={whatsappText} schema={[service]}>
+  <section class="about-hero offer-hero">
+    <h1>{h1}</h1>
+    <p class="tagline">{tagline}</p>
+    <p class="offer-actions">
+      <a class="btn-primary" href="/contact/#quote">Request a Quote <Fa name="arrow-right" /></a>
+      <a class="btn-outline" href={whatsappLink(whatsappText)} target="_blank" rel="noopener"><Fa name="whatsapp" set="brands" /> WhatsApp</a>
+    </p>
+  </section>
+  <Breadcrumbs items={[{ name: h1 }]} />
+  <article class="about-section prose offer">
+    {
+      image && (
+        <div class="offer-figure">
+          <Image src={image} alt={imageAlt} widths={[480, 720, 960]} sizes="(max-width: 768px) 90vw, 560px" loading="eager" />
+        </div>
+      )
+    }
+    <slot />
+    <h2>Frequently Asked Questions</h2>
+    <Faq items={faqs} />
+  </article>
+  {
+    relatedProducts.length > 0 && (
+      <section class="content-section">
+        <h2 data-aos="fade-up">{relatedHeading}</h2>
+        <div class="product-range-container">
+          {relatedProducts.map((p, i) => (
+            <ProductCard href={productUrl(p)} title={p.name} image={mainImage(p)} text={`${p.code} · ${sizeLabel(p, true)}`} delay={i * 150} />
+          ))}
+        </div>
+      </section>
+    )
+  }
+</Base>

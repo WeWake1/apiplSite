@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { execFileSync } from 'node:child_process';
 import { getCollection } from 'astro:content';
 import { categories, products, productUrl } from '../lib/catalog';
+import { offers } from '../data/offers';
 
 // Every indexable page (thank-you and 404 are noindex and left out).
 //
@@ -39,6 +40,7 @@ export const GET: APIRoute = async ({ site }) => {
       productUrl(p),
       ['src/pages/products/[category]/[slug].astro', `src/content/products/${p.slug}.md`, `src/assets/products/${p.slug}`, PRODUCT_DATA],
     ]),
+    ...offers.map((o): [string, string[]] => [o.path, [o.file, 'src/layouts/OfferPage.astro']]),
     ['/quality-certifications/', ['src/pages/quality-certifications.astro']],
     ['/contact/', ['src/pages/contact/index.astro']],
     ['/guides/', ['src/pages/guides/index.astro', ...guideFiles]],

@@ -220,7 +220,7 @@ Cloning Pallet Euro into a folder called `palletEuroSite` keeps the same layout 
 
 We work through `docs/seo-plan/` one step at a time. For each step: explain it, do it, verify it, record it here. The owner wants to understand each step in depth, so explain the why, not just the how.
 
-| # | Step | Status (updated 13 Dec 2026) | Evidence / notes |
+| # | Step | Status (updated 13 Dec 2026, late) | Evidence / notes |
 |---|---|---|---|
 | 1 | One official address: https://ambicapatterns.com | Done, verified | The www, http and .in addresses and the old `.html` pages all 301 to the matching .com page (checked with curl). `http://ambicapatterns.in` takes 2 hops (Hostinger forces HTTPS first), which is fine. The live site matches the latest build. |
 | 1b | Sitemap in Search Console | Done, verified | `sitemap.xml` shows "Success" with 44 discovered pages, which is every page (404 and thank-you are left out on purpose). |
@@ -229,14 +229,14 @@ We work through `docs/seo-plan/` one step at a time. For each step: explain it, 
 | 2b | Bing Webmaster Tools (also feeds ChatGPT search and DuckDuckGo) | Done (owner, 20 Nov) | Imported from GSC. Recommendations (29 Nov): IndexNow (proposed), missing description on old `/about.html` (redirects now; clears on rescan), few backlinks (steps 7 and 10). |
 | 3 | Technical audit of the live site | Done (21 Nov) | 404s, quote links, designer noindex, font CLS (product pages now Performance 100, CLS 0), contrast, sitemap lastmod. Details in the 11–21 Nov sections below. |
 | 4 | Keyword research | Done, draft (29 Nov) | `docs/seo-plan/keyword-research/keyword-map.md`, `questions-and-guides.md`, `content-roadmap.md`. Google Keyword Planner volumes still optional (owner would need a Google Ads account). |
-| 5 | On-page optimisation against the keywords | Phase 1 built 30 Nov, **NOT committed or live** (checked 13 Dec) | Content roadmap, phase 1: "Bangalore" in titles, home H1, descriptions ≤150, South India `areaServed`, `sameAs`, founding year. |
-| 6 | Google Business Profile | Audited (29 Nov) | 4.5★ (11), 9,179 views, links to the .com. **Its phone (91102 80274) differs from the website**; the name has "(INDIA)". See `docs/seo-plan/listings-audit.md`. |
-| 7 | Listings (IndiaMART, JustDial, TradeIndia, Bing Places, Apple Business Connect) | Audited (29 Nov) | `docs/seo-plan/listings-audit.md`. None of IndiaMART, Justdial or TradeIndia links to the website. IndiaMART has a "Euro Epal Pallets" product, boxes and crates, and generic About text. Justdial main category = wooden packaging box. Founding year 1991/2000/2001 conflicts. |
+| 5 | On-page optimisation and new pages | Phase 1 **live** (13 Dec); Phase 2 **drafted** (4 pages, 13 Dec) | Phase 1 (titles, H1, descriptions, areaServed, sameAs, delivery FAQ) deployed and verified 13 Dec. Phase 2 drafts in `docs/seo-plan/drafts/`: heat-treated (ready, waiting for wording approval), used EPAL, custom and plastic (waiting for the owner's [ASK] answers). Phases 3–5 not started. |
+| 6 | Google Business Profile | Audited; small fixes proposed (13 Dec) | Its primary phone is now 98868 37016 (matches the website). Still: website field is `http://www.ambicapatterns.com/` (should be `https://ambicapatterns.com/`, which also fixes Bing via sync); the name has "(INDIA)"; category "Pallet supplier" (Bing maps it to "Wholesaler"). |
+| 7 | Listings (IndiaMART, JustDial, TradeIndia, Bing Places, Apple Business Connect) | Bing Places done (13 Dec); the rest postponed | **Bing Places:** imported from GBP and verified by the owner; pending publish (7–12 days). Claude added the email, a 482-character description and services (Delivery, Bulk Orders, Packaging) and submitted 2 custom services for review. Name, address, phone, website and category are locked to the GBP sync. **IndiaMART / Justdial / TradeIndia:** the owner has no logins or OTP access now, so they're postponed (edits in `listings-audit.md`). |
 | 8 | Reviews routine | To do | |
 | 9 | Content (guides, real photos, case studies) | Planned (29 Nov) | 21 guides plus FAQ blocks in `docs/seo-plan/questions-and-guides.md`; order in `content-roadmap.md`. |
 | 10 | Links and reputation | To do | |
 | 11 | AI search (AI Overviews, ChatGPT and others) | To do | |
-| 12 | Measurement | Live (21 Nov); lead events fixed 29 Nov | GA4 G-M1HF49H6XK. The lead events never fired before 29 Nov (window.gtag bug). Fixed in zip `ambica-site-2026-11-29-1928.zip`; after upload, mark the 4 events as key events. |
+| 12 | Measurement | Done (13 Dec) | GA4 G-M1HF49H6XK. The lead events have fired since 29 Nov; `whatsapp_click`, `phone_click`, `email_click` and `generate_lead` were starred as key events on 13 Dec. |
 
 ### Re-verified 11 November 2026
 
@@ -499,3 +499,17 @@ Zip: `deploy/ambica-site-2026-11-11-1410.zip`.
   - The owner's answers are in the draft: a certificate with every order; urgent orders within days; port or depot delivery when needed; usually 50+ pallets but any quantity. No [ASK] lines remain.
   - **Waiting for the owner's approval of the wording**, then build.
 - **Tomorrow:** request indexing for hw06 and pallet-collar-1200x800 (today's quota was used).
+
+### 13 December 2026, night: Bing Places, phone, Phase 2 drafts
+
+- **Bing Places:** see step 7 in section 10.
+- **Phone settled:** the main number is +91 98868 37016. It's already first on the website and in the schema, and it's the primary number on GBP and Bing. All three numbers stay in use.
+- **Listings postponed:** the owner has no logins or OTP access for IndiaMART, Justdial or TradeIndia.
+- **Phase 2 drafts:** `heat-treated-export-pallets.md` has no [ASK] lines left. The other three have open questions:
+  - `used-epal-pallets.md`: 10;
+  - `custom-pallets.md`: 9;
+  - `plastic-pallets.md`: 7, and the key question is which plastic pallets Ambica supplies.
+- **Waiting for the owner:**
+  1. approval of the heat-treated page wording, then build and deploy;
+  2. answers to the [ASK] lines;
+  3. OK to fix the website field on GBP (http://www → https), which also corrects Bing on its next sync.

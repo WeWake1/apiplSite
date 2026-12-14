@@ -538,3 +538,52 @@ Zip: `deploy/ambica-site-2026-11-11-1410.zip`.
   - Registered to Ambica Patterns India Pvt Ltd (2021, expires Aug 2027). It's an IndiaMART-hosted mini-site.
   - It ranks second for the brand and feeds Google Images.
   - It lists "Euro Epal Pallets" and a stock EPAL-stamp image. Fix it through IndiaMART when there's a login: rename the products, remove the EPAL image, link to ambicapatterns.com. Pointing the domain at the new site would remove the IndiaMART catalogue at that address.
+
+### 13–14 December 2026, night: offer pages live, Business Profile filled in, Phase 3 drafts
+
+- **Offer pages live.** `deploy/ambica-site-2026-12-13-2323-offers.zip` (55 changed files, 533 KB) holds the 4 pages, the footer list, the sitemap, the CSS and the two new links.
+  - Uploaded with the changed-files method ("Upload files", then "Extract to → Here, replacing existing files"), and the zip was deleted afterwards.
+  - All 55 files are hash-identical live.
+  - IndexNow returned 200 for the 4 pages, `/quality-certifications/` and `/guides/ispm-15-heat-treatment/`.
+- **Image box removed (live; `legacy.css` not yet committed):** the owner saw the renders sitting in a white box. `.offer-figure img` now uses `mix-blend-mode: multiply` and a soft edge mask, so the render's white background melts into the page. Checked on `/custom-pallets/` and `/heat-treated-pallets/`.
+- **www vs non-www (answered for the owner):** every page's canonical is `https://ambicapatterns.com/`. `http://www…` takes 2 redirects to get there and `https://www…` takes 1. The profile now links straight to the canonical address, with no redirect hops, and Bing Places copies the same URL.
+- **Google Business Profile (approved by the owner on 13 Dec):**
+  - Live: the logo (720 × 720 brand mark), the 11 website photos, the new 680-character description, the website `https://ambicapatterns.com/` and WhatsApp `https://wa.me/919886837016`.
+  - **Phones, pending review (Google says up to 7 days):** primary 098868 37016, plus 099866 00163 and 091102 80274. GBP allows only 2 extra numbers, so the landline 080 2370 0163 dropped off and 81233 29333 isn't on yet. **Owner to choose** which number 81233 29333 replaces.
+  - **Opening date not set:** Google needs a year *and* a month, and it means "opened at this address". **Owner to give the month.**
+  - **7 custom services** under "Pallet supplier", each with a description (review up to a day):
+    - Heat-treated export pallets (ISPM-15)
+    - Custom wooden pallets
+    - Used EPAL pallets
+    - Plastic pallets (new and used)
+    - Used pallet buy-back and collection
+    - Fumigation with certificate
+    - Seaworthy export packing on pallets and skids
+  - **8 products**, each with a render on white and a link to its page. All use the category "Wooden pallets" except the collars, which have their own category "Pallet collars":
+    - Euro-Size Pallets
+    - CP-Type Pallets (CP1 to CP9)
+    - GMA Pallets (48 x 40 inch)
+    - Pinewood Pallets
+    - Hardwood Pallets (Heavy Duty)
+    - Wooden Pallet Collars (1200 x 800)
+    - Heat-Treated Export Pallets (ISPM-15)
+    - Custom Wooden Pallets (Made to Your Size)
+    - No EPAL claim on any new pallet. The collars text leaves out heat treatment, because the site doesn't claim it for collars.
+  - **Cover photo:** still the signboard. The owner turned down the factory pallet photo. The proposed new cover is `src/assets/photos/forklift-loading-pallets.jpg`, cropped to 1600 × 900 (`extract top 170`): new pallets with IN-083 HT stamps going onto a truck. **Waiting for the owner.**
+  - **Stock photos:** the EPAL stamp close-up (387 views) and the pallet on a blue background (1.55K views), both June 2025. **Delete only with the owner's OK**: a deleted profile photo can't be restored, only uploaded again.
+  - **Visitor photos:**
+    - The feet-on-a-pallet photo (Nov 2020) was reported as "Poor Quality", and Google confirmed "Report received".
+    - The "blank grey frame" from the 13 Dec audit could not be found in the Maps or Search galleries on 14 Dec, so nothing else was reported.
+    - Other visitor photos with feet in the frame remain. Reporting them needs the owner's OK.
+  - **Automation notes:**
+    - Product form: `…/local/business/3435584310035427726/editprofile/products/add`. Reload it for each product; the confirmation page keeps hidden copies of the old form.
+    - Option refs move when categories are added, so `find` the option before clicking it.
+    - The Grammarly extension injects a frame into text fields, and Chrome then blocks the automation ("Cannot access a chrome-extension:// URL of different extension"). Reloading the page clears it.
+- **Search Console (14 Dec):**
+  - Indexing requested for `/heat-treated-pallets/`. The next request hit the daily quota, which seems to reset at midnight US Pacific (about 1:30 pm in India).
+  - **Still to request:** `/custom-pallets/`, `/used-epal-pallets/`, `/plastic-pallets/`, hw06 and pallet-collar-1200x800.
+  - Sitemap resubmitted (48 URLs; GSC showed 44 discovered until it re-reads the file).
+- **Phase 3 drafts** in `docs/seo-plan/drafts/`, each with [ASK] lines for the owner:
+  - `compressed-wood-pallets.md` (`/compressed-wood-pallets/`): made or bought in, sizes and loads, nesting, stock, a processed-wood declaration, photos;
+  - `pallet-fumigation.md` (`/pallet-fumigation/`): who fumigates and signs the certificate, MB stamp or not, what the certificate shows, timing, validity, cargo or container fumigation.
+  - Still to draft: plywood and rubberwood pallets; dunnage and skids; machine and seaworthy packing; buy-back, repair and scrap; packing materials. After those come guides 1–2: extend the ISPM-15 guide, then ISPM-15 India.

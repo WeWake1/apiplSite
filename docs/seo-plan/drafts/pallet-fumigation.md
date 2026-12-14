@@ -8,6 +8,25 @@ Confirmed facts used:
 - The live heat-treated page says MB "is being phased out and is banned inside the EU". This page keeps the same wording.
 - Not offered: heat treatment of customers' own wood, VCI or vacuum packing, container lashing.
 
+Researched facts used (added 14 Dec; sources at the end):
+- **ISPM-15, Annex 1 (methyl bromide, treatment code MB):**
+  - exposure of **at least 24 hours**, with the wood and air at **10 °C or warmer**;
+  - a minimum concentration × time (CT) over 24 h of 650 g·h/m³ at 21 °C or above (final concentration at least 24 g/m³), 800 at 16–20.9 °C (28 g/m³) and 900 at 10–15.9 °C (32 g/m³);
+  - an example schedule at 21 °C or above: 48 g/m³ to start, and at least 36, 31 and 24 g/m³ at 2, 4 and 24 hours;
+  - gas is monitored at 2, 4 and 24 hours;
+  - wood thicker than **20 cm** at its smallest dimension must not be MB-treated;
+  - bark must be removed **before** MB treatment;
+  - the enclosure must be gas-tight and loaded to no more than 80 %.
+- ISPM-15 also says NPPOs "are encouraged to promote the use of alternative treatments", because MB depletes the ozone layer (Montreal Protocol).
+- Approved ISPM-15 treatment codes in the 2017 edition: HT (heat), DH (dielectric heating) and MB. Later editions also list SF (sulfuryl fluoride), per UK guidance.
+- **India:**
+  - DPPQS publishes **NSPM-12** (2011), its guidelines for assessing, auditing and accrediting fumigation agencies for methyl bromide;
+  - a 2006 DPPQS registration letter requires the agency's registration number on every fumigation certificate it issues;
+  - the current NSPM-12 text couldn't be retrieved (the PDF on plantquarantineindia.org came back empty), so the page says "accredited agency" and the owner confirms the details. **[CHECK]**
+- **EU:** MB fumigation of wood packaging is not allowed *inside* the EU, but MB-treated wood packaging from outside the EU is still accepted under ISPM-15 (Australian advice notice 2010; IPPC summary of EU rules). The live heat-treated FAQ ("banned inside the EU") is accurate.
+- **Australia:** goods fumigated with MB for Australia must be treated by a provider registered under Australia's **AFAS** scheme. Indian providers appear on AFAS lists. **[CHECK]**
+- **Certificate validity:** no official Indian rule was found for a "21 days" validity. It appears only on commercial blogs (e.g. "21–30 days"), so the page won't state a figure unless the owner confirms one.
+
 Lines marked **[ASK]** need the owner's answer before the page is built. This page has more of them than usual, because fumigation for export in India is a regulated job and every claim must be exact.
 
 ---
@@ -59,7 +78,7 @@ Not sure? Send us the destination country and what your buyer has asked for, and
 
 | | Heat treatment (HT) | Methyl bromide fumigation (MB) |
 |---|---|---|
-| How it works | The wood core is held at 56 °C for at least 30 minutes | The pallets are sealed in with methyl bromide gas for a set time, then aired |
+| How it works | The wood core is held at 56 °C for at least 30 minutes | The pallets are sealed in a gas-tight enclosure with methyl bromide for at least 24 hours at 10 °C or warmer, then aired |
 | Chemicals | None | A toxic gas; the pallets are aired before use |
 | Accepted | Almost every country that follows ISPM-15 | Many countries, but it is being phased out and is banned inside the EU |
 | Proof | IN-083 HT stamp and our heat-treatment certificate | Fumigation certificate **[ASK: and an MB stamp?]** |
@@ -75,6 +94,9 @@ Not sure? Send us the destination country and what your buyer has asked for, and
 
 **What is a fumigation certificate?**
 A document from the fumigation operator stating that the goods or packaging were fumigated, with the chemical used, the dose, the exposure time and the date. Buyers and customs at the destination use it to check that the wood packaging was treated against pests.
+
+**How long does fumigation take?**
+Under ISPM-15, wood packaging is exposed to methyl bromide for at least 24 hours, at 10 °C or warmer, and then aired before it is handled. Allow at least two days from the start of fumigation to dispatch. **[ASK: what lead time do you quote?]**
 
 **How long is a fumigation certificate valid?**
 **[ASK: what do you tell customers? Many exporters plan to ship within 21 days of fumigation, but please give the rule you work to.]**
@@ -104,3 +126,13 @@ No. Pallets made wholly of processed wood, such as plywood or compressed wood, a
 - **Structured data:** BreadcrumbList, FAQPage and Service.
 - **Image:** the IN-083 HT stamp render is already used on the heat-treated page, so this page needs something else. **[ASK: is there a photo of a fumigation in progress (pallets under a sheet), or of a sample certificate with the details blurred?]** Otherwise, the page goes without a main image.
 - **Wording rule:** never say "fumigation-free" or suggest that the IN-083 registration covers MB until the owner confirms it.
+
+## Research sources
+
+- ISPM 15 (IPPC, adopted 2013, published 2017), Annex 1 (methyl bromide schedule, tables 1 and 2) and Annex 2 (treatment codes): https://www.ippc.int/en/publications/640/
+- India, NSPM-12 *Guidelines for assessment, audit and accreditation of fumigation agencies for undertaking methyl bromide fumigation* (2011), IPPC country page: https://www.ippc.int/es/countries/india/implementationispm/2013/02/nspm-12-guidelines-for-assessment-audit-and-accreditation-of-fumigation-agencies-for-undertaking-methyly-bromide-fumigation-
+- India, NSPM-11 *Quarantine treatments and application procedures (methyl bromide)* (2011): https://www.ippc.int/en/countries/india/implementationispm/2013/02/nspm-11-quarantine-treatments-and-application-procedures-methyl-bromide-/
+- Australia, AFAS: https://agriculture.gov.au/import/before/prepare/treatment-outside-australia/afas
+- Australia, advice notice 2010 on EU methyl bromide rules (imports still accepted): https://www.agriculture.gov.au/export/controlled-goods/plants-plant-products/ian/ian-2010/2010-09
+- IPPC summary of EU wood packaging rules: https://assets.ippc.int/static/media/files/cnpublications/2013/04/23/1168514003178_WPM_overview_eu_rules.pdf
+- UK, wood packaging for import and export (treatment codes including SF): https://www.gov.uk/guidance/wood-packaging-material-for-import-and-export

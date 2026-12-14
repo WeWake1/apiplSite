@@ -8,6 +8,18 @@ Confirmed facts used:
 - Delivery across South India; a quote within one working day.
 - Not offered: air-freight pallets, HDPE/nestable plastic pallets. So the page doesn't target air freight.
 
+Researched facts used (added 14 Dec; sources at the end):
+- **ISPM-15, section 2.1, exempts** "wood packaging made wholly of processed wood material, such as plywood, particle board, oriented strand board or veneer that has been created using glue, heat or pressure, or a combination thereof".
+  - Presswood pallets are moulded from wood fibres or chips and resin under heat and pressure, so they fall under this, provided the pallet is *wholly* processed wood. One with solid wood parts would need treatment.
+  - Some importing countries add their own rules, so the page says "check your destination" once.
+- **Typical ratings published by makers abroad** (for the owner's reference only; the page will show Ambica's own figures):
+  - 1000 × 1200 mm: about 900 kg moving load and 2,700 kg static, weighing 14.5 kg (Rajapack UK);
+  - 48 × 40 in medium duty: about 680 kg (1,500 lb), weighing about 15 kg (Nelson, One Way Solutions);
+  - nestable 800 × 1200-size export pallet: about 1,130 kg (2,500 lb), weighing about 12 kg (One Way Solutions).
+  - So "light to medium loads" is a fair summary.
+- **Nesting:** an Indian listing claims nestable presswood pallets save "up to 60 %" of storage and transport space. That is a seller's claim, so the page won't quote a figure.
+- **Indian makers seen:** Mapac Technology, Shree Maruti Timbers (Ankleshwar) and Bhagawati Timber (Bengaluru), all on IndiaMART or TradeIndia. Useful if Ambica buys them in.
+
 Lines marked **[ASK]** need the owner's answer before the page is built.
 
 ---
@@ -79,7 +91,7 @@ Both are good pallets; the load and the trip decide. Tell us what you ship and w
 ### Frequently Asked Questions
 
 **Do compressed wood pallets need ISPM-15 heat treatment or fumigation?**
-No. ISPM-15 covers solid wood packaging. Pallets made wholly of processed wood, such as compressed wood, plywood or particle board, are exempt, because the heat, glue and pressure used to make them already remove pests. They don't need an IPPC stamp. **[ASK: do you give customers a letter or declaration saying the pallets are processed wood? Some customs officers ask for one.]**
+No. ISPM-15 exempts packaging "made wholly of processed wood material" created using glue, heat or pressure, such as plywood, particle board and OSB. Compressed wood pallets are made exactly that way, so they need no heat treatment, no fumigation and no IPPC stamp. A few countries add their own rules, so check if you ship somewhere unusual. **[ASK: do you give customers a letter or declaration saying the pallets are processed wood? Some customs officers ask for one.]**
 
 **How much weight can a compressed wood pallet carry?**
 **[ASK: give the figures for your main size, moving and stacked.]**
@@ -106,3 +118,12 @@ Both are processed wood and both are exempt from ISPM-15. Compressed wood pallet
 - **Structured data:** BreadcrumbList, FAQPage and Service (as on the other offer pages). No `Product` entry, because no prices are shown.
 - **Image:** a real photo of the compressed wood pallets you supply would be best. **[ASK: can you send 1–2 photos?]** A 3D render is possible, but the moulded shape varies by maker, so a photo is safer. Until then, the page can go without a main image.
 - **Guide 17** in `questions-and-guides.md` (presswood questions) is covered by this page's FAQ, so no separate guide is needed.
+
+## Research sources
+
+- ISPM 15 (IPPC, adopted 2013, published 2017), section 2.1 exemptions: https://www.ippc.int/en/publications/640/
+- USDA APHIS and Canada CFIA on processed-wood exemptions and mixed construction: https://www.aphis.usda.gov/plant-exports/wood-packaging-material/treatment-programs and https://inspection.canada.ca/en/plant-health/forestry/imports/wood-packaging/questions-and-answers
+- Rajapack UK, presswood pallet 1000 × 1200 (900 kg dynamic, 2,700 kg static, 14.5 kg): https://www.rajapack.co.uk/workplace-equipment/pallets/presswood-pallets-1000x1200mm_skuIPM5.html
+- One Way Solutions, moulded wood export pallets (ratings and weights): https://oneway-solutions.com/32-x-48-molded-wood-pallet-export-ready
+- Nelson Company, pressed wood nestable pallet 48 × 40: https://www.nelsoncompany.com/pallet.cfm?Pallet=313
+- Indian compressed wood pallet listings: https://m.indiamart.com/impcat/compressed-wood-pallet.html and https://www.tradeindia.com/products/presswood-pallets-3712678.html

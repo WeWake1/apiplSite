@@ -587,3 +587,40 @@ Zip: `deploy/ambica-site-2026-11-11-1410.zip`.
   - `compressed-wood-pallets.md` (`/compressed-wood-pallets/`): made or bought in, sizes and loads, nesting, stock, a processed-wood declaration, photos;
   - `pallet-fumigation.md` (`/pallet-fumigation/`): who fumigates and signs the certificate, MB stamp or not, what the certificate shows, timing, validity, cargo or container fumigation.
   - Still to draft: plywood and rubberwood pallets; dunnage and skids; machine and seaworthy packing; buy-back, repair and scrap; packing materials. After those come guides 1–2: extend the ISPM-15 guide, then ISPM-15 India.
+
+### 14 December 2026, afternoon: Business Profile finished, Search Console check, all Phase 3 drafts
+
+- **Business Profile (owner's answers, 14 Dec):**
+  - **Cover: live.** It's the owner's warehouse photo of new pallet stacks, which had been posted 3 weeks earlier. It was cropped from the owner's screenshot to 1244 × 765, without Google's frame or the "<" arrow.
+  - **The EPAL-stamp close-up and the pallet on a blue background are the owner's own phone photos, not stock.** Keep them; never delete them.
+  - **Opening date: June 2000, live.** The month is a placeholder; the owner will give the exact month later.
+  - **Phones: pending Google review** (it says up to 7 days). Primary 098868 37016, plus 091102 80274 and 081233 29333. 099866 00163 and the landline 080 2370 0163 were removed at the owner's request.
+  - Still in review from 13 Dec: some of the 8 products (custom, heat-treated, collars) and the 7 services.
+- **Search Console (14 Dec, after the quota reset at about 1:30 pm IST):**
+  - **All 4 offer pages are indexed:** heat-treated, custom, used EPAL and plastic.
+  - **Indexing requested:** hw06 and pallet-collar-1200x800 (both "Discovered – currently not indexed").
+  - The other "Discovered" pages (pinewood category, pw01, pw02, pw04, pw05, pw06, pw08, cp9) and "Crawled – currently not indexed" hw01 were already requested on 13 Dec. Asking again doesn't move them up the queue.
+  - The other crawled-not-indexed URL is `www…/products.html`, a redirect, which is fine.
+  - **Sitemap:** read 14 Dec, Success, 48 pages.
+  - **404 fix validated:** message "Page indexing issues successfully fixed" (14 Dec).
+  - Manual actions: none. Security issues: none. Breadcrumbs: 19 valid. Core Web Vitals: no data yet (too little traffic). HTTPS: all pages.
+  - **Product snippets: 9 invalid**, all "Either offers, review, or aggregateRating should be specified". This is the known no-prices choice and doesn't affect ranking.
+  - **Performance, last 3 months:** 86 clicks, 5.09K impressions, CTR 1.7 %, average position 7.8.
+    - "wooden pallets in bangalore" is at about #1.9 and "wooden pallet manufacturers in bangalore" at about #4.5.
+    - **"standard pallet size": 700 impressions at #7.6 and 0 clicks**, plus "pallet size": 360 at #6.2. That makes the sizes guide (Phase 6, item 8) a quick win.
+  - **Automation note:** in a narrow browser window (about 860 px), Search Console's search box ignores the Enter key. Open the search, type the URL, then dispatch a `keydown` Enter on `document.activeElement` with JS.
+- **Phase 3 drafts: all 7 written** in `docs/seo-plan/drafts/`. Each has [ASK] lines and a "Research sources" section:
+  - `compressed-wood-pallets.md`: updated with the ISPM-15 §2.1 wording and makers' load figures;
+  - `pallet-fumigation.md`: updated with the ISPM-15 methyl bromide schedule (24 h minimum, 10 °C minimum, CT table, 20 cm limit), India's NSPM-12, EU and Australia (AFAS) notes, and "no official 21-day rule found";
+  - `plywood-rubberwood-pallets.md`: plywood is exempt only if the pallet is *wholly* processed wood, and solid blocks bring back ISPM-15; rubberwood is solid wood, so it needs heat treatment;
+  - `wooden-dunnage-and-skids.md`: ISPM-15 Annex 2 asks for the full mark on every dunnage piece (stamp along the whole length);
+  - `seaworthy-export-packing.md`: built on Chubb/MIT and TIS-GDV practice, and states clearly that there are no crates, VCI, vacuum packing or lashing;
+  - `pallet-buy-back.md`: buy-back, collection and scrap;
+  - `packing-materials.md`: stretch film, PP/PET strapping, corrugated boxes and bubble wrap.
+- **Important finding for the owner (EPAL repair):** EPAL's own documents say "The repair of EPAL Euro pallets is only permitted with a valid EPAL licence" and repair marking nails carrying the repairer's licence number. If Ambica has no EPAL repair licence:
+  - the buy-back page must not say "we repair EPAL pallets";
+  - the live `/used-epal-pallets/` wording ("checked and repaired") should be reviewed.
+  - **Asked the owner; nothing on the live site was changed.**
+- **Research method:** web-fetch can't read PDFs, but it saves them under the session's `tool-results/`.
+  - Text was extracted with a small Swift PDFKit tool: `scratchpad/tools/pdftext.swift`. Compile it with `swiftc`; the first compile takes several minutes.
+  - The ISPM-15 (2017 edition) text is in the session scratchpad (`research/ispm15-b.txt`), which is temporary. The key clauses are quoted in the drafts.

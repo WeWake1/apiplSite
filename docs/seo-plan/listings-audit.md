@@ -46,7 +46,7 @@ Google also checks that a business's name, address and phone match across the we
 
 ## Suggested description (for IndiaMART, TradeIndia, Justdial and others)
 
-> Ambica Patterns India Pvt Ltd manufactures wooden pallets at its own plant in Chikkabanavara, Bangalore, and delivers across South India. We make custom pinewood pallets, Euro-size (1200 × 800, 1200 × 1000), CP1–CP9 chemical, GMA, hardwood and plywood pallets, compressed wood pallets and pallet collars. We also supply plastic pallets, and used, second-hand and refurbished EPAL pallets. Export pallets are ISPM-15 heat treated in our registered facility (IN-083) and stamped "IN-083 HT". Fumigation certificates, pallet repair, used-pallet buy-back and seaworthy export packing are available. ISO 9001. Website: https://ambicapatterns.com
+> Ambica Patterns India Pvt Ltd manufactures wooden pallets at its own plant in Chikkabanavara, Bangalore, and delivers across South India. We make custom pinewood pallets, Euro-size (1200 × 800, 1200 × 1000), CP1–CP9 chemical, GMA, hardwood and plywood pallets, compressed wood pallets and pallet collars. We also supply plastic pallets, and used, second-hand and refurbished EPAL pallets. Export pallets are ISPM-15 heat treated in our registered facility (IN-083) and stamped "IN-083 HT". Fumigation certificates, pallet repair, used-pallet buy-back, dunnage and skids, and packing materials are available. ISO 9001. Website: https://ambicapatterns.com
 
 (Founded 2000. Owner, 29 Nov: Ambica no longer makes boxes or crates, but **the existing box/crate listings stay for now**; revisit much later.)
 

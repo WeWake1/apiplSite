@@ -1,26 +1,26 @@
 # Draft: Compressed Wood Pallets page (Phase 3, page 1)
 
-Status: **draft for the owner's approval** (14 December 2026). Nothing here is on the site yet.
+Status: **owner's answers applied (14 December 2026); ready for wording approval.** Nothing here is on the site yet.
+
+Owner's answers (14 Dec):
+- Don't say whether Ambica makes these pallets or buys them in. The page says "we supply" only.
+- Sizes and loads depend on the customer's requirement, so the page has no size table. It asks for the size and load instead.
 
 Confirmed facts used:
-- Ambica sells compressed wood (presswood) pallets (owner, 23 Nov; already stated on `/custom-pallets/`).
-- Plywood and compressed wood are processed wood, so ISPM-15 does not apply to them (ISPM-15 guide and `/custom-pallets/`).
+- Ambica offers compressed wood (presswood) pallets (owner, 23 Nov; already on `/custom-pallets/`).
 - Delivery across South India; a quote within one working day.
 - Not offered: air-freight pallets, HDPE/nestable plastic pallets. So the page doesn't target air freight.
 
-Researched facts used (added 14 Dec; sources at the end):
+Researched facts used (sources at the end):
 - **ISPM-15, section 2.1, exempts** "wood packaging made wholly of processed wood material, such as plywood, particle board, oriented strand board or veneer that has been created using glue, heat or pressure, or a combination thereof".
-  - Presswood pallets are moulded from wood fibres or chips and resin under heat and pressure, so they fall under this, provided the pallet is *wholly* processed wood. One with solid wood parts would need treatment.
+  - Presswood pallets are moulded from wood fibres or chips and resin under heat and pressure, so they fall under this, as long as the pallet is *wholly* processed wood.
   - Some importing countries add their own rules, so the page says "check your destination" once.
-- **Typical ratings published by makers abroad** (for the owner's reference only; the page will show Ambica's own figures):
-  - 1000 × 1200 mm: about 900 kg moving load and 2,700 kg static, weighing 14.5 kg (Rajapack UK);
-  - 48 × 40 in medium duty: about 680 kg (1,500 lb), weighing about 15 kg (Nelson, One Way Solutions);
-  - nestable 800 × 1200-size export pallet: about 1,130 kg (2,500 lb), weighing about 12 kg (One Way Solutions).
+- **Typical ratings from makers abroad** (reference only; not shown on the page):
+  - 1000 × 1200 mm: about 900 kg moving and 2,700 kg static, 14.5 kg (Rajapack UK);
+  - 48 × 40 in: about 680 kg (Nelson, One Way Solutions);
+  - nestable 800 × 1200-size: about 1,130 kg (One Way Solutions).
   - So "light to medium loads" is a fair summary.
-- **Nesting:** an Indian listing claims nestable presswood pallets save "up to 60 %" of storage and transport space. That is a seller's claim, so the page won't quote a figure.
-- **Indian makers seen:** Mapac Technology, Shree Maruti Timbers (Ankleshwar) and Bhagawati Timber (Bengaluru), all on IndiaMART or TradeIndia. Useful if Ambica buys them in.
-
-Lines marked **[ASK]** need the owner's answer before the page is built.
+- Nesting isn't claimed: no confirmation for the pallets Ambica supplies.
 
 ---
 
@@ -33,8 +33,6 @@ Lines marked **[ASK]** need the owner's answer before the page is built.
 | Description (153 characters) | Compressed wood (presswood) pallets in Bangalore: one-piece, nail-free and exempt from ISPM-15, so they ship abroad with no heat treatment or fumigation. |
 | Main heading (H1) | Compressed Wood Pallets |
 | Searches it targets | compressed wood pallets, compressed wood pallets manufacturers in india, pressed wood pallets, presswood pallets price, moulded wood pallets |
-
-**[ASK: do you make these pallets in your plant, or buy them in and resell them?]** If you make them, the title and text can say "manufacturer"; if not, they say "supplier", as below.
 
 ---
 
@@ -49,24 +47,14 @@ Compressed wood pallets, also called presswood or moulded wood pallets, are pres
 ### Why Exporters Choose Them
 
 - **No export treatment.** No heat treatment, no IPPC stamp and no fumigation, so there is less paperwork and nothing to wait for.
-- **Light.** Much lighter than a solid wood pallet of the same size, so you pay less freight on every shipment. **[ASK: the weight of your most common size, e.g. "about 15 kg for 1200 × 1000"?]**
+- **Light.** Much lighter than a solid wood pallet of the same size, so you pay less freight on every shipment.
 - **Clean and nail-free.** Smooth, one-piece surfaces with no nails or splinters to tear bags or cartons.
 - **All the same.** Every pallet has the same size and weight, which suits automatic lines and stretch wrapping.
-- **They save space when empty.** **[ASK: do the pallets you sell nest into each other? If yes: "Empty pallets nest inside each other, so a stack takes a fraction of the space of wooden pallets." If no, this point is removed.]**
 - **Made for one-way shipping.** A good fit when the pallets will not come back.
 
 ### Sizes and Loads
 
-**[ASK: which sizes do you supply, and what can each carry?]** The table will show only what you confirm:
-
-| Size (mm) | Entry | Moving load (forklift) | Stacked load (static) | Usually in stock? |
-|---|---|---|---|---|
-| 1200 × 1000 | 4-way | [ASK] | [ASK] | [ASK] |
-| 1200 × 800 | 4-way | [ASK] | [ASK] | [ASK] |
-| 1100 × 1100 | 4-way | [ASK] | [ASK] | [ASK] |
-| Other sizes | | | | [ASK] |
-
-Need a size that isn't listed? Compressed wood pallets come from fixed moulds, so the sizes are set. For any other size, see our [custom wooden pallets](/custom-pallets/).
+Compressed wood pallets come in standard footprints. Tell us the size you need and the weight per pallet, and we will confirm a pallet rated for your load. For a size or load they can't handle, we will suggest one of our [custom wooden pallets](/custom-pallets/).
 
 ### Compressed Wood or Solid Wood?
 
@@ -75,7 +63,7 @@ Need a size that isn't listed? Compressed wood pallets come from fixed moulds, s
 | Export treatment | Not needed (processed wood) | Heat treated and stamped IN-083 HT in our own chamber |
 | Weight | Lighter | Heavier |
 | Sizes | Standard sizes from moulds | Any size |
-| Loads | Light to medium loads **[ASK: confirm]** | Built for any load, including very heavy ones |
+| Loads | Light to medium loads | Built for any load, including very heavy ones |
 | Water | Keep dry: long soaking weakens them | Copes better with damp |
 | Repair | Can't be repaired | Easy to repair |
 | Best for | One-way export of light to medium loads | Heavy loads, repeated use, custom sizes |
@@ -85,16 +73,16 @@ Both are good pallets; the load and the trip decide. Tell us what you ship and w
 ### How Ordering Works
 
 1. **Tell us** the size, the quantity, the weight per pallet and where it is going.
-2. **Get a quote** within one working day. **[ASK: are they usually in stock? If not, how long does an order take? Any minimum quantity?]**
+2. **Get a quote** within one working day.
 3. **We deliver** to your factory or packing site anywhere in South India.
 
 ### Frequently Asked Questions
 
 **Do compressed wood pallets need ISPM-15 heat treatment or fumigation?**
-No. ISPM-15 exempts packaging "made wholly of processed wood material" created using glue, heat or pressure, such as plywood, particle board and OSB. Compressed wood pallets are made exactly that way, so they need no heat treatment, no fumigation and no IPPC stamp. A few countries add their own rules, so check if you ship somewhere unusual. **[ASK: do you give customers a letter or declaration saying the pallets are processed wood? Some customs officers ask for one.]**
+No. ISPM-15 exempts packaging "made wholly of processed wood material" created using glue, heat or pressure, such as plywood, particle board and OSB. Compressed wood pallets are made exactly that way, so they need no heat treatment, no fumigation and no IPPC stamp. A few countries add their own rules, so check if you ship somewhere unusual.
 
 **How much weight can a compressed wood pallet carry?**
-**[ASK: give the figures for your main size, moving and stacked.]**
+It depends on the size and design. They suit light to medium loads. Tell us the weight per pallet and we will confirm a pallet rated for it.
 
 **Are compressed wood pallets waterproof?**
 No. They cope with normal humidity, but they shouldn't stand in water or stay wet for long, because soaking weakens them. Keep them under cover.
@@ -103,7 +91,7 @@ No. They cope with normal humidity, but they shouldn't stand in water or stay we
 It depends on the size, the load rating and the quantity. Send us your requirement and we will quote within one working day.
 
 **Compressed wood or plywood pallets: what's the difference?**
-Both are processed wood and both are exempt from ISPM-15. Compressed wood pallets are moulded in one piece in standard sizes. Plywood pallets are built from plywood sheets and blocks, so they can be made to other sizes. **[ASK: are your plywood pallets made to order in any size?]**
+Both are processed wood and both are exempt from ISPM-15. Compressed wood pallets are moulded in one piece in standard sizes. Plywood pallets are built from plywood sheets to your size, with the thickness and grade to suit your load. See our [plywood pallets](/plywood-pallets/).
 
 ---
 
@@ -111,12 +99,12 @@ Both are processed wood and both are exempt from ISPM-15. Compressed wood pallet
 
 - **Built with the `OfferPage` layout**, like the four Phase 2 pages; added to `src/data/offers.ts` (footer "What We Offer" list and sitemap).
 - **Links in:**
-  - `/custom-pallets/` "The Wood" paragraph: link "compressed wood (presswood)" to this page;
+  - `/custom-pallets/` "The Wood" paragraph: link "compressed wood (presswood)";
   - `/heat-treated-pallets/`: a line such as "Don't want any treatment? Compressed wood pallets are exempt from ISPM-15";
   - the ISPM-15 guide, at the processed-wood exemption sentence.
-- **Links out:** heat-treated pallets, custom pallets, Contact, the ISPM-15 guide.
-- **Structured data:** BreadcrumbList, FAQPage and Service (as on the other offer pages). No `Product` entry, because no prices are shown.
-- **Image:** a real photo of the compressed wood pallets you supply would be best. **[ASK: can you send 1–2 photos?]** A 3D render is possible, but the moulded shape varies by maker, so a photo is safer. Until then, the page can go without a main image.
+- **Links out:** heat-treated pallets, custom pallets, plywood pallets, Contact, the ISPM-15 guide.
+- **Structured data:** BreadcrumbList, FAQPage and Service. No `Product` entry, because no prices are shown.
+- **Image:** a photo of the compressed wood pallets you supply would be best. Until then, the page goes without a main image.
 - **Guide 17** in `questions-and-guides.md` (presswood questions) is covered by this page's FAQ, so no separate guide is needed.
 
 ## Research sources

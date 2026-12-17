@@ -24,12 +24,12 @@ Only these may be targeted. Anything not listed here stays off the site.
 - **Export services:**
   - ISPM-15 heat-treated pallets (IN-083);
   - fumigation (methyl bromide) with a fumigation certificate;
-  - machine and seaworthy export packing (on pallets and skids; **no boxes**).
+  - ~~machine and seaworthy export packing~~: **not offered** (owner, 14 Dec 2026: "We don't really provide that service"). Ambica supplies the skids and dunnage only.
 - **Other services:**
   - stretch wrapping, and pallets supplied with boxes on them;
   - scrap pallet collection and disposal;
   - general packing materials sold separately (stretch film, strapping, corrugated boxes, bubble wrap).
-- **Not offered:** wooden boxes and crates of any kind (including plywood boxes and fruit/vegetable crates), cable drums, pallet rental or pooling, heat treatment as a service on customers' own wood, VCI/vacuum packing, container lashing, HDPE/nestable pallets, air-freight pallets, branding pallets with customer logos.
+- **Not offered:** machine packing / seaworthy packing as a service (14 Dec 2026), wooden boxes and crates of any kind (including plywood boxes and fruit/vegetable crates), cable drums, pallet rental or pooling, heat treatment as a service on customers' own wood, VCI/vacuum packing, container lashing, HDPE/nestable pallets, air-freight pallets, branding pallets with customer logos.
 - **Industries supplied:**
   - warehouse and storage;
   - pharma, food and FMCG;
@@ -167,7 +167,7 @@ Only these may be targeted. Anything not listed here stays off the site.
 
 | Service | Keywords |
 |---|---|
-| Machine and seaworthy export packing | seaworthy packing, machine packing (and machine packing material), export packing services. Wooden boxes aren't offered, so describe it as packing on pallets and skids. |
+| ~~Machine and seaworthy export packing~~ | **Dropped 14 Dec 2026: not offered.** "seaworthy packing" questions can go in guide 20 (export packing checklist), with links to dunnage and skids. |
 | Fumigation (methyl bromide) and certificate | fumigation certificate for export (from india), how to get a fumigation certificate for export, fumigated pallets for export, ispm 15 fumigation |
 | Used pallet buy-back, repair, scrap collection | pallet buyers near me, companies that buy wooden pallets, pallet recycling, scrap pallets collection, pallet disposal, wooden pallet repair, pallet repair services |
 | Stretch wrapping and packing materials | packing material suppliers / dealers / wholesale in bangalore, packaging material suppliers in bangalore, stretch wrapping pallets, corrugated box with wooden pallet |

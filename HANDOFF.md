@@ -624,3 +624,41 @@ Zip: `deploy/ambica-site-2026-11-11-1410.zip`.
 - **Research method:** web-fetch can't read PDFs, but it saves them under the session's `tool-results/`.
   - Text was extracted with a small Swift PDFKit tool: `scratchpad/tools/pdftext.swift`. Compile it with `swiftc`; the first compile takes several minutes.
   - The ISPM-15 (2017 edition) text is in the session scratchpad (`research/ispm15-b.txt`), which is temporary. The key clauses are quoted in the drafts.
+
+### 14 December 2026, evening: owner's answers to the Phase 3 questions; sizes guide updated (local)
+
+- **Owner's answers (14 Dec):**
+  1. EPAL repair: "keep this blank". Pages make no EPAL-repair claims, and the live `/used-epal-pallets/` wording stays as it is.
+  2. Compressed wood: don't say whether Ambica makes the pallets or buys them in.
+  3. Fumigation: done in-house, with Ambica's own stamp code. The exact code (IN-083 MB?) is still to confirm.
+  4. Plywood and rubberwood get **two pages**. Plywood thickness and grade are to the customer's requirement.
+  5. Rubberwood: usually kiln dried, sometimes heat treated only.
+  6. Dunnage is made to the client's requirements.
+  7. **Machine packing is not offered** ("We don't really provide that service").
+  8. Buy-back: **any kind of pallet**.
+  9. Packing materials: all types stocked, supplied to the customer's requirement.
+  10. Sizes guide update: yes.
+- **Drafts updated** (all ready for wording approval):
+  - compressed wood, fumigation (one [ASK] left: the exact MB stamp code);
+  - `plywood-pallets.md` and `rubberwood-pallets.md` (the combined draft is deleted);
+  - dunnage and skids, buy-back, packing materials.
+  - `seaworthy-export-packing.md` is marked **DROPPED**; its research is kept for guide 20.
+- **Machine-packing claim, follow-ups:**
+  - `src/pages/heat-treated-pallets.astro` "Also for Exporters": the "Seaworthy packing: we pack machines…" bullet is replaced by "Skids and dunnage: heat-treated skids for machines and heavy cargo, and dunnage to block and brace loads in the container, all stamped {site.ippc} HT." **Local only; deploy after the owner's OK.**
+  - Google Business Profile service "Seaworthy export packing on pallets and skids": **asked the owner** whether to remove it or replace it with a skids-and-dunnage service.
+  - The offers list in `keyword-map.md`, the Phase 3 table in `content-roadmap.md` (now with a status column) and the listing description in `listings-audit.md` are updated.
+- **Sizes guide (`src/content/guides/pallet-sizes.md`), local only, built and checked; deploy after the owner's OK:**
+  - **Fixed an error:** ISO 6780:2003's square sizes are 1067, 1100 and **1140** × 1140 mm, not 1165 (that's Australia's national size). Checked against the ISO 6780 sample text; tolerance +3/−6 mm.
+  - New: a short answer at the top; a 2-column ISO chart (mm and inches in one cell, phone-friendly); "What is the standard pallet size in India?" with **IS 17427:2020** (BIS, *Wooden (Timber) Pallets for Packaging, Storage and Transportation – Specification*, no amendments issued); a CP1–CP9 table from `products.json`; EPAL facts (25 kg, 1,500 kg safe working load); and a container table.
+  - **Container counts** (floor, one layer, 20 ft inside 5.90 × 2.35 m, 40 ft inside 12.03 × 2.35 m), worked out by hand, including staggered layouts:
+    - Euro 11 / 23–25;
+    - 1200 × 1000: 9–10 / 20–22 (10 needs a staggered pattern);
+    - 48 × 40: 9–10 / 20–21;
+    - 1100 or 1140 square: 10 / 20.
+  - New meta title "Standard Pallet Sizes Chart in mm & Inches (India & Export)"; `updated: 2026-12-14` (schema `dateModified`).
+  - At 390 px, all 3 tables fit with no sideways scroll. About 1,160 words (was about 800).
+  - Why: Search Console shows "standard pallet size" at 700 impressions, position 7.6, 0 clicks. Google India's results page has an AI Overview and "People also ask: What is the standard pallet size in India?".
+- **To deploy** (after the owner's OK and commit, so the sitemap lastmod updates):
+  - `npm run build`, compare with live, make a changed-files zip, upload via hPanel;
+  - then IndexNow for `/guides/pallet-sizes/` and `/heat-treated-pallets/`, and request indexing for the guide in GSC.
+- The local preview server was left running on port 4321 for the owner to look at. Stop it with `npx astro preview stop`.

@@ -31,16 +31,17 @@ Pace: about 2–4 pages per session. Commercial pages come before guides, becaus
 
 ## Phase 3: new commercial pages (wave 2)
 
-| Page | Main searches |
-|---|---|
-| Compressed wood (presswood) pallets | compressed wood pallets manufacturers in india, pressed wood pallets price |
-| Plywood and rubberwood pallets | plywood pallets manufacturers, rubber wood pallets |
-| Wooden dunnage and skids | wooden dunnage, wooden dunnage for pipes, wooden skids |
-| Fumigation (methyl bromide) and certificate | fumigation certificate for export from india |
-| Machine and seaworthy export packing (on pallets and skids) | seaworthy packing, machine packing, export packing services |
-| Used-pallet buy-back, pallet repair, scrap collection | pallet buyers, companies that buy wooden pallets, pallet repair, scrap pallets collection |
-| Packing materials (stretch film, strapping, corrugated boxes, bubble wrap) | packing material suppliers / dealers / wholesale in bangalore |
-| ~~Pallets for beds and furniture~~ | **Dropped:** the owner does bulk business only (29 Nov). |
+| Page | Main searches | Status |
+|---|---|---|
+| Compressed wood (presswood) pallets | compressed wood pallets manufacturers in india, pressed wood pallets price | Drafted (`drafts/compressed-wood-pallets.md`), answers applied 14 Dec |
+| Plywood pallets | plywood pallets manufacturers, do plywood pallets need fumigation | Drafted (`drafts/plywood-pallets.md`); split from rubberwood at the owner's request, 14 Dec |
+| Rubberwood pallets | rubber wood pallets | Drafted (`drafts/rubberwood-pallets.md`), 14 Dec |
+| Wooden dunnage and skids | wooden dunnage, wooden dunnage for pipes, wooden skids | Drafted (`drafts/wooden-dunnage-and-skids.md`), answers applied 14 Dec |
+| Fumigation (methyl bromide) and certificate | fumigation certificate for export from india | Drafted (`drafts/pallet-fumigation.md`); in-house fumigation confirmed 14 Dec; exact MB stamp code to confirm |
+| ~~Machine and seaworthy export packing~~ | seaworthy packing, machine packing | **Dropped 14 Dec:** not offered. Research kept in `drafts/seaworthy-export-packing.md` for guide 20 |
+| Used-pallet buy-back and scrap collection | pallet buyers, companies that buy wooden pallets, scrap pallets collection | Drafted (`drafts/pallet-buy-back.md`); buys any kind of pallet; no EPAL-repair claim (owner: "keep this blank") |
+| Packing materials (stretch film, strapping, corrugated boxes, bubble wrap) | packing material suppliers / dealers / wholesale in bangalore | Drafted (`drafts/packing-materials.md`), answers applied 14 Dec |
+| ~~Pallets for beds and furniture~~ | | **Dropped:** the owner does bulk business only (29 Nov). |
 
 ## Phase 4: industry pages ("Pallets for …"), 6 first, then the rest
 Start with: Pharma · Food and FMCG · Engineering, auto and machinery · Chemicals and paints (CP pallets) · Warehouse and logistics / 3PL · Agriculture, seeds and coffee (export).

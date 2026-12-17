@@ -1,6 +1,11 @@
-# Draft: Seaworthy Export Packing page (Phase 3, page 5)
+# Draft: Seaworthy Export Packing page (Phase 3, page 5) — DROPPED
 
-Status: **draft for the owner's approval** (14 December 2026). Nothing here is on the site yet.
+Status: **DROPPED (owner, 14 December 2026): "We don't really provide that service."** Ambica doesn't pack machines (no bolting machines to skids, no packing at the customer's site). It supplies the skids and dunnage, which are covered by `wooden-dunnage-and-skids.md`.
+- **Don't build this page.**
+- The research below (Chubb/MIT, TIS-GDV, CTU Code) is kept for guide 20, *Export packing checklist*, which can explain seaworthy packing in general terms.
+- Follow-ups from this decision:
+  - the live `/heat-treated-pallets/` bullet "Seaworthy packing: we pack machines…" is replaced by "Skids and dunnage…" (pending the owner's OK to deploy);
+  - the Google Business Profile service "Seaworthy export packing on pallets and skids" should be removed or replaced (owner to OK).
 
 Confirmed facts used:
 - Ambica packs machines and heavy cargo on heat-treated pallets and skids, ready for sea freight (owner, 23 Nov; live on `/heat-treated-pallets/`).

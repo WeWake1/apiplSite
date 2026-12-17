@@ -662,3 +662,45 @@ Zip: `deploy/ambica-site-2026-11-11-1410.zip`.
   - `npm run build`, compare with live, make a changed-files zip, upload via hPanel;
   - then IndexNow for `/guides/pallet-sizes/` and `/heat-treated-pallets/`, and request indexing for the guide in GSC.
 - The local preview server was left running on port 4321 for the owner to look at. Stop it with `npx astro preview stop`.
+
+### 17 December 2026: Phase 3 live, sizes guide live, two new guides ready, Phase 4 drafting
+
+- **Owner's answers (17 Dec):**
+  - the fumigation stamp is **IN-083 MB** (the same registration code);
+  - "build them": the 7 Phase 3 pages;
+  - "sure proceed": the container and fumigation-certificate guides;
+  - OK to put the sizes guide and the heat-treated fix live and to update the Business Profile;
+  - the owner **committed everything up to `867a6c8`** before this session.
+- **Search Console (17 Dec, data to 14 Dec):**
+  - **46 indexed** (was 32) and 23 not indexed: 11 redirects and 9 canonical alternates, both expected, plus 2 "discovered" (hw06, pw04) and 1 "crawled" (`www…/products.html`, a redirect).
+  - hw06 showed "URL is unknown to Google", so indexing was requested again. pw04 was left alone (requested 13 Dec).
+  - Last 28 days: 73 clicks, 4.96K impressions, CTR 1.5 %, average position 7.9.
+- **Deployed `deploy/ambica-site-2026-12-17-phase3.zip`** (58 files, 471 KB):
+  - the 7 new offer pages: `/compressed-wood-pallets/`, `/pallet-fumigation/`, `/plywood-pallets/`, `/rubberwood-pallets/`, `/wooden-dunnage-and-skids/`, `/pallet-buy-back/` and `/packing-materials/`;
+  - the updated sizes guide and the heat-treated "Skids and dunnage" fix, which add links to the new pages;
+  - links to the new pages from the custom, used-EPAL and plastic pages and the ISPM-15 guide;
+  - `offers.ts` now has 11 entries, so every footer changed;
+  - the sitemap (55 URLs).
+  - Built with all files present: 57 pages, all internal links resolve, and each new page has Service, FAQPage and BreadcrumbList schema.
+  - The upload was hash-checked live: all 58 files match. The zip was then deleted from `public_html`.
+  - IndexNow: 13 URLs, HTTP 200. Sitemap resubmitted; it was read on 17 Dec with 55 pages. Indexing requested for the 7 new pages and `/guides/pallet-sizes/` (9 requests today including hw06).
+  - **Sitemap dates:** the new pages show lastmod 2026-12-13, because their files weren't committed yet and the date falls back to `OfferPage.astro`. This corrects itself on the next deploy after the owner commits.
+- **Business Profile:**
+  - the service "Seaworthy export packing on pallets and skids" is **renamed** "Heat-treated skids and dunnage", with a new description;
+  - the "Fumigation with certificate" description now says in-house and IN-083 MB;
+  - the phone change is still in Google's longer review (day 3 of up to 7).
+- **Two new guides, ready but not live** (owner's OK needed). Written by forked subagents and checked by Claude:
+  - `src/content/guides/pallets-per-container.md` (about 1,190 words). Every layout was re-verified, including the staggered 10-pallet 1200 × 1000. Fixed: "Euro fills best" → floor coverage (1140 square about 94 %, 1200 × 1000 staggered about 87 %, Euro about 76 %).
+  - `src/content/guides/fumigation-certificate-export.md` (about 1,230 words): ISPM-15 MB schedule, DPPQS/NSPM-12, validity (no ISPM-15 rule; "21 days" only as "often quoted"), EU and AFAS. Fixed: the MB stamp is the proof, and the certificate is often asked for, not required.
+  - **They are in `src/content/guides/`**, so the next build includes them. Don't deploy until the owner approves, or move them out first.
+- **Phase 4:** two forked subagents are drafting the 6 industry pages in `docs/seo-plan/drafts/industry-*.md`.
+- **Phase 4 drafts done** (forked subagents, scanned by Claude for banned claims). Each has 2–4 [ASK] lines:
+  - `industry-pharma.md` (`/pallets-for-pharma/`)
+  - `industry-food-fmcg.md` (`/pallets-for-food-and-fmcg/`)
+  - `industry-warehouse-3pl.md` (`/pallets-for-warehouses/`)
+  - `industry-engineering-auto.md` (`/pallets-for-engineering/`)
+  - `industry-chemicals-paints.md` (`/pallets-for-chemicals/`)
+  - `industry-agriculture-coffee.md` (`/pallets-for-agriculture/`)
+  - The drafts recommend a new `src/data/industries.ts` list ("Industries We Serve"), not more footer links.
+  - **Finding:** EPAL now licenses "EPAL CP" pallets, and some big chemical buyers say EPAL CP only from 2026. The site's "CP-type" wording is right; the chemicals draft says plainly that Ambica's CP pallets are not EPAL-licensed.
+- **GBP:** all 8 products are now approved (none pending). Four post drafts are in `docs/seo-plan/gbp-posts.md`; **nothing is posted** (needs the owner's OK).

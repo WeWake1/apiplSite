@@ -16,7 +16,7 @@ ISPM-15 is the *International Standard for Phytosanitary Measures No. 15*, publi
 
 It applies to **wood packaging material** made of solid wood thicker than 6 mm: pallets, crates, boxes, cable drums and the dunnage used to brace cargo. Most countries that trade internationally, including the EU, the USA, Canada, Australia, China and the Gulf states, enforce it at their borders.
 
-Packaging made entirely from processed wood, such as plywood, particle board, OSB or veneer, is exempt, because the manufacturing process already kills pests.
+Packaging made entirely from processed wood, such as plywood, particle board, OSB or veneer, is exempt, because the manufacturing process already kills pests. That is why [compressed wood pallets](/compressed-wood-pallets/) and pallets made wholly of [plywood](/plywood-pallets/) need no treatment or stamp.
 
 ## How heat treatment works
 

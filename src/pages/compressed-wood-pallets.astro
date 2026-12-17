@@ -1,0 +1,59 @@
+---
+import OfferPage from '../layouts/OfferPage.astro';
+import { site } from '../data/site';
+
+const faqs = [
+  { q: 'Do compressed wood pallets need ISPM-15 heat treatment or fumigation?', a: 'No. ISPM-15 exempts packaging "made wholly of processed wood material" created using glue, heat or pressure, such as plywood, particle board and OSB. Compressed wood pallets are made exactly that way, so they need no heat treatment, no fumigation and no IPPC stamp. A few countries add their own rules, so check if you ship somewhere unusual.' },
+  { q: 'How much weight can a compressed wood pallet carry?', a: 'It depends on the size and design. They suit light to medium loads. Tell us the weight per pallet and we will confirm a pallet rated for it.' },
+  { q: 'Are compressed wood pallets waterproof?', a: 'No. They cope with normal humidity, but they should not stand in water or stay wet for long, because soaking weakens them. Keep them under cover.' },
+  { q: 'How much does a compressed wood pallet cost?', a: 'It depends on the size, the load rating and the quantity. Send us your requirement and we will quote within one working day.' },
+  { q: 'Compressed wood or plywood pallets: what is the difference?', a: 'Both are processed wood and both are exempt from ISPM-15. Compressed wood pallets are moulded in one piece in standard sizes. Plywood pallets are built from plywood sheets to your size, with the thickness and grade to suit your load.' },
+];
+---
+
+<OfferPage
+  title="Compressed Wood Pallets in Bangalore | No ISPM-15 Needed"
+  description="Compressed wood (presswood) pallets in Bangalore: one-piece, nail-free and exempt from ISPM-15, so they ship abroad with no heat treatment or fumigation."
+  h1="Compressed Wood Pallets"
+  tagline="One-piece presswood pallets that go for export with no heat treatment, no stamp and no fumigation certificate."
+  serviceName="Compressed wood (presswood) pallets"
+  faqs={faqs}
+  whatsappText="Hello Ambica Patterns, I would like a quote for compressed wood pallets."
+  cta={{ title: 'Shipping One Way?', text: 'Tell us the size, the weight per pallet and the destination. We reply with a quote within one working day.', label: 'Request a Quote' }}
+>
+  <p>Compressed wood pallets, also called presswood or moulded wood pallets, are pressed in one piece from wood fibres and resin under heat and pressure. Because they are processed wood, ISPM-15 does not apply to them: they can go for export with no heat treatment, no stamp and no fumigation certificate. We supply them from Bangalore to factories and exporters across South India.</p>
+
+  <h2>Why Exporters Choose Them</h2>
+  <ul>
+    <li><strong>No export treatment.</strong> No heat treatment, no IPPC stamp and no fumigation, so there is less paperwork and nothing to wait for.</li>
+    <li><strong>Light.</strong> Much lighter than a solid wood pallet of the same size, so you pay less freight on every shipment.</li>
+    <li><strong>Clean and nail-free.</strong> Smooth, one-piece surfaces with no nails or splinters to tear bags or cartons.</li>
+    <li><strong>All the same.</strong> Every pallet has the same size and weight, which suits automatic lines and stretch wrapping.</li>
+    <li><strong>Made for one-way shipping.</strong> A good fit when the pallets will not come back.</li>
+  </ul>
+
+  <h2>Sizes and Loads</h2>
+  <p>Compressed wood pallets come in standard footprints. Tell us the size you need and the weight per pallet, and we will confirm a pallet rated for your load. For a size or load they cannot handle, we will suggest one of our <a href="/custom-pallets/">custom wooden pallets</a>.</p>
+
+  <h2>Compressed Wood or Solid Wood?</h2>
+  <table>
+    <thead><tr><th></th><th>Compressed wood</th><th>Solid wood (pinewood)</th></tr></thead>
+    <tbody>
+      <tr><td>Export treatment</td><td>Not needed (processed wood)</td><td>Heat treated and stamped {site.ippc} HT in our own chamber</td></tr>
+      <tr><td>Weight</td><td>Lighter</td><td>Heavier</td></tr>
+      <tr><td>Sizes</td><td>Standard sizes from moulds</td><td>Any size</td></tr>
+      <tr><td>Loads</td><td>Light to medium</td><td>Any load, including very heavy ones</td></tr>
+      <tr><td>Water</td><td>Keep dry: long soaking weakens them</td><td>Copes better with damp</td></tr>
+      <tr><td>Repair</td><td>Cannot be repaired</td><td>Easy to repair</td></tr>
+      <tr><td>Best for</td><td>One-way export of light to medium loads</td><td>Heavy loads, repeated use, custom sizes</td></tr>
+    </tbody>
+  </table>
+  <p>Both are good pallets; the load and the trip decide. Tell us what you ship and where, and we will suggest the right one. For solid wood export pallets, see <a href="/heat-treated-pallets/">heat-treated export pallets</a>, and for flat-deck pallets that also need no treatment, see <a href="/plywood-pallets/">plywood pallets</a>.</p>
+
+  <h2>How Ordering Works</h2>
+  <ol>
+    <li><strong>Tell us</strong> the size, the quantity, the weight per pallet and where it is going.</li>
+    <li><strong>Get a quote</strong> within one working day.</li>
+    <li><strong>We deliver</strong> to your factory or packing site anywhere in South India.</li>
+  </ol>
+</OfferPage>

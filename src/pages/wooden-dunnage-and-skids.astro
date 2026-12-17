@@ -1,0 +1,64 @@
+---
+import OfferPage from '../layouts/OfferPage.astro';
+import { site } from '../data/site';
+
+const faqs = [
+  { q: 'What is dunnage?', a: 'Wood used to secure or support cargo that does not stay with the goods: bearers, blocking, chocks and spacers. It is thrown away or reused once the cargo is unloaded.' },
+  { q: 'Does dunnage need ISPM-15 heat treatment?', a: 'Yes. ISPM-15 covers dunnage as well as pallets and crates. For export, dunnage must be heat treated (or fumigated) and carry the IPPC mark. Pieces too small to carry a complete mark should not be used.' },
+  { q: 'Can I cut heat-treated dunnage to length myself?', a: 'Yes, as long as every piece you use still carries a complete mark. If you need short pieces, tell us the lengths and we will supply them cut and marked.' },
+  { q: 'Do you supply dunnage for pipes?', a: 'Yes. Tell us the pipe diameters and how the pipes will be stacked, and we will make saddles, chocks and spacers to suit.' },
+  { q: 'What is the difference between a skid and a pallet?', a: 'A skid has runners but no bottom deck; a pallet has a bottom deck as well. Skids are better for heavy, one-off loads such as machines; pallets are better for stacking, racking and repeated handling.' },
+  { q: 'Do you pack machines onto the skids?', a: 'No. We make and heat treat the skids and dunnage; your team or your packer fixes the machine to the skid.' },
+];
+---
+
+<OfferPage
+  title="Wooden Dunnage & Skids | ISPM-15 Heat Treated, Bangalore"
+  description="Heat-treated wooden dunnage and skids from Bangalore for export cargo, ISPM-15 treated in our own chamber (IN-083) and marked for customs."
+  h1="Wooden Dunnage and Skids"
+  tagline="Made to your requirements, heat treated in our own chamber and stamped for customs."
+  serviceName="Heat-treated wooden dunnage and skids"
+  faqs={faqs}
+  related={['pw05-pinewood-skid-pallet-1100x1100', 'hw04-hardwood-skid-pallet-1235x1200', 'hw06-hardwood-pallet-1200x1200-full-base']}
+  relatedHeading="Skids and Heavy-Duty Pallets"
+  whatsappText="Hello Ambica Patterns, I would like a quote for dunnage and skids."
+  cta={{ title: 'Loading a Container Soon?', text: 'Tell us what you are shipping, the sizes you need and your shipping date. We reply with a quote within one working day.', label: 'Request a Quote' }}
+>
+  <p>Dunnage is the loose wood that holds cargo in place in a container, truck or ship's hold. Skids are simple platforms on runners that carry machines and heavy, bulky items. Both count as wood packaging under ISPM-15, so for export they must be heat treated and carry the IPPC mark. We make both to your requirements in our own plant in Bangalore, heat treat them in our own registered chamber ({site.ippc}) and supply them ready for customs.</p>
+
+  <h2>Dunnage Made to Your Requirement</h2>
+  <p>Tell us what you are shipping and how it sits in the container, and we will cut the dunnage to suit, for example:</p>
+  <ul>
+    <li><strong>Bearers and runners:</strong> timber laid under heavy items to spread the load and lift it clear for forks and slings.</li>
+    <li><strong>Blocking and bracing pieces:</strong> to fill gaps and stop cargo shifting in a container.</li>
+    <li><strong>Chocks and wedges:</strong> to stop drums, coils, cable reels and pipes from rolling.</li>
+    <li><strong>Pipe saddles:</strong> cut to the pipe's curve, to support and separate layers of pipes.</li>
+    <li><strong>Spacers and separators:</strong> between layers, so forks and air can get through.</li>
+  </ul>
+  <p>Sizes, sections and lengths are made to your order.</p>
+
+  <h2>Marked for Customs</h2>
+  <p>Under ISPM-15, every piece of dunnage used for export should show the full IPPC mark. A short offcut without a complete mark can stop a shipment. Our export dunnage is heat treated in our own chamber and stamped with the IPPC mark, <strong>{site.ippc}</strong> and <strong>HT</strong>. Tell us the lengths you need, so every piece you use carries a complete mark.</p>
+
+  <h2>Skids</h2>
+  <p>A skid is a platform with a top deck on runners and no bottom deck. It sits low, takes forks from two sides, and can be slid or dragged when there is no forklift. That makes it the usual base for machines and heavy, bulky items.</p>
+  <ul>
+    <li><strong>Built to the load.</strong> Runner size, spacing and deck boards are chosen for the weight and footprint of what goes on top.</li>
+    <li><strong>Pinewood or hardwood.</strong> Pinewood for most loads; hardwood for very heavy or concentrated ones.</li>
+    <li><strong>Heat treated for export,</strong> stamped {site.ippc} HT.</li>
+    <li><strong>Standard or made to order.</strong> Start from one of the skids below, or send us your sizes.</li>
+  </ul>
+
+  <h2>Skid or Pallet?</h2>
+  <table>
+    <thead><tr><th></th><th>Skid</th><th>Pallet</th></tr></thead>
+    <tbody>
+      <tr><td>Bottom deck</td><td>None: runners sit on the floor</td><td>Yes</td></tr>
+      <tr><td>Fork entry</td><td>2 sides</td><td>2 or 4 sides</td></tr>
+      <tr><td>Stacking and racking</td><td>Limited</td><td>Good</td></tr>
+      <tr><td>Without a forklift</td><td>Can be slid or dragged</td><td>Needs a pallet truck or forklift</td></tr>
+      <tr><td>Best for</td><td>Machines, heavy and bulky one-off loads</td><td>Regular warehouse and transport loads</td></tr>
+    </tbody>
+  </table>
+  <p>Shipping abroad? See <a href="/heat-treated-pallets/">heat-treated export pallets</a>, and read how many pallets fit in a container in our <a href="/guides/pallet-sizes/">pallet sizes guide</a>.</p>
+</OfferPage>

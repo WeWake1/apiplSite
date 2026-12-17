@@ -1,0 +1,64 @@
+---
+import OfferPage from '../layouts/OfferPage.astro';
+import { site } from '../data/site';
+
+const faqs = [
+  { q: 'What is a fumigation certificate?', a: 'A document from the fumigation operator stating that the goods or packaging were fumigated, with the chemical used, the dose, the exposure time and the date. Buyers and customs at the destination use it to check that the wood packaging was treated against pests.' },
+  { q: 'How long does fumigation take?', a: 'Under ISPM-15, wood packaging is exposed to methyl bromide for at least 24 hours, at 10 °C or warmer, and then aired before it is handled. Tell us your shipping date and we will plan the treatment around it.' },
+  { q: 'Do I need fumigation if my pallets are already heat treated?', a: `Usually not. A pallet stamped ${site.ippc} HT meets ISPM-15 by itself. Some buyers ask for fumigation anyway, so follow what your order or letter of credit says.` },
+  { q: 'Is methyl bromide banned?', a: 'It is being phased out worldwide to protect the ozone layer, but it is still allowed for quarantine and export treatments. Its use is banned inside the EU. Heat treatment avoids the question altogether.' },
+  { q: 'Do plywood or compressed wood pallets need fumigation?', a: 'No. Pallets made wholly of processed wood, such as plywood or compressed wood, are exempt from ISPM-15 and need neither heat treatment nor fumigation.' },
+];
+---
+
+<OfferPage
+  title="Pallet Fumigation & Fumigation Certificate | Bangalore"
+  description="Methyl bromide fumigation of export pallets in Bangalore, with a fumigation certificate for your documents. ISPM-15 heat treatment also in-house."
+  h1="Pallet Fumigation with Certificate"
+  tagline={`Export pallets fumigated in-house, stamped ${site.ippc} MB and supplied with our fumigation certificate.`}
+  serviceName="Methyl bromide fumigation of export pallets, with certificate"
+  faqs={faqs}
+  related={['euro-pallet-1200x800', 'gma-pallet-1220x1016', 'cp1-type-pallet-1000x1200']}
+  relatedHeading="Popular Export Pallets"
+  whatsappText="Hello Ambica Patterns, I would like a quote for fumigated export pallets."
+  cta={{ title: 'Buyer Asking for Fumigation?', text: 'Send us the pallet size, quantity, destination and shipping date. We reply with a quote within one working day.', label: 'Request a Quote' }}
+>
+  <p>Some importers still ask for fumigated wood packaging and a fumigation certificate. We fumigate export pallets with methyl bromide <strong>in-house</strong>, stamp them with our own registered mark, and give you the fumigation certificate with the order, so your shipping documents are complete.</p>
+  <p>For most destinations, heat treatment is the better choice. It is accepted under ISPM-15 almost everywhere, it leaves no chemicals in the wood, and we do it in our own chamber too. See <a href="/heat-treated-pallets/">heat-treated export pallets</a>.</p>
+
+  <h2>When You Need Fumigation</h2>
+  <ul>
+    <li><strong>Your buyer asks for it,</strong> in the order or the letter of credit.</li>
+    <li><strong>The destination asks for it</strong> for your kind of goods.</li>
+    <li><strong>Otherwise, choose heat treatment.</strong> A {site.ippc} HT stamp meets ISPM-15 on its own, with no fumigation needed.</li>
+  </ul>
+  <p>Not sure? Send us the destination country and what your buyer has asked for, and we will tell you which one fits.</p>
+
+  <h2>What You Get</h2>
+  <ul>
+    <li><strong>Pallets made and fumigated by us,</strong> built in our plant from kiln-dried pinewood and fumigated in-house.</li>
+    <li><strong>Our own fumigation stamp</strong> on every pallet: the IPPC mark with <strong>{site.ippc} MB</strong>.</li>
+    <li><strong>A fumigation certificate</strong> with every consignment, ready for your shipping documents.</li>
+    <li><strong>Timed to your shipment.</strong> Fumigation needs at least 24 hours under gas, then airing. Tell us your shipping date when you ask for a quote.</li>
+  </ul>
+
+  <h2>Heat Treatment or Fumigation?</h2>
+  <table>
+    <thead><tr><th></th><th>Heat treatment (HT)</th><th>Methyl bromide (MB)</th></tr></thead>
+    <tbody>
+      <tr><td>How it works</td><td>The wood core is held at 56 °C for at least 30 minutes</td><td>The pallets are sealed in a gas-tight enclosure with methyl bromide for at least 24 hours at 10 °C or warmer, then aired</td></tr>
+      <tr><td>Chemicals</td><td>None</td><td>A toxic gas; the pallets are aired before use</td></tr>
+      <tr><td>Accepted</td><td>Almost every country that follows ISPM-15</td><td>Many countries, but it is being phased out and is banned inside the EU</td></tr>
+      <tr><td>Proof</td><td>{site.ippc} HT stamp and our heat-treatment certificate</td><td>{site.ippc} MB stamp and our fumigation certificate</td></tr>
+      <tr><td>Our advice</td><td>First choice for export</td><td>When your buyer or the destination asks for it</td></tr>
+    </tbody>
+  </table>
+  <p>Pallets made wholly of processed wood need neither: see our <a href="/compressed-wood-pallets/">compressed wood pallets</a> and <a href="/plywood-pallets/">plywood pallets</a>. For the rules in detail, read our <a href="/guides/ispm-15-heat-treatment/">ISPM-15 guide</a>.</p>
+
+  <h2>How Ordering Works</h2>
+  <ol>
+    <li><strong>Tell us</strong> the pallet size, quantity, destination and shipping date, and whether your buyer has asked for fumigation, heat treatment or both.</li>
+    <li><strong>Get a quote</strong> within one working day.</li>
+    <li><strong>We build, fumigate and deliver</strong> the pallets with the certificate, to your factory or packing site in South India, or to the port or container depot when you need it.</li>
+  </ol>
+</OfferPage>

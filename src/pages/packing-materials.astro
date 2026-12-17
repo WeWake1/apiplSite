@@ -1,0 +1,43 @@
+---
+import OfferPage from '../layouts/OfferPage.astro';
+
+const faqs = [
+  { q: 'Do you sell packing materials on their own, without pallets?', a: 'Yes. Packing materials are sold separately, or on the same delivery as your pallets.' },
+  { q: 'PP or PET strap: which do I need?', a: 'PP is fine for light to medium loads and hand strapping. For heavy loads, or loads that settle in transit, PET holds its tension much better.' },
+  { q: 'Which corrugated box do I need?', a: '3-ply for light items, 5-ply for most heavier goods and 7-ply for heavy or export loads. The paper weight (GSM) and bursting factor matter as much as the ply count, so tell us the weight and stacking height.' },
+  { q: 'Can you stretch-wrap our goods on your pallets?', a: 'Yes. We can supply pallets stretch-wrapped with your boxes already on them.' },
+  { q: 'Which areas do you deliver to?', a: 'Across South India.' },
+];
+---
+
+<OfferPage
+  title="Packing Materials in Bangalore | Stretch Film, Straps, Boxes"
+  description="Stretch film, PP and PET strapping, corrugated boxes and bubble wrap in Bangalore, delivered with your pallets. Pallets can come stretch-wrapped."
+  h1="Packing Materials"
+  tagline="Stretch film, strapping, corrugated boxes and bubble wrap: all common types in stock, supplied to your requirement."
+  serviceName="Packing materials: stretch film, strapping, corrugated boxes and bubble wrap"
+  faqs={faqs}
+  whatsappText="Hello Ambica Patterns, I would like a quote for packing materials."
+  cta={{ title: 'Need Packing Materials?', text: 'Tell us what you need and how much. We reply with a quote within one working day.', label: 'Request a Quote' }}
+>
+  <p>Everything you need to pack goods on a pallet, from one supplier: <strong>stretch film, strapping, corrugated boxes and bubble wrap</strong>. We stock all common types and supply them to your requirement, on their own or on the same delivery as your pallets. We can also deliver your pallets already stretch-wrapped, with your boxes on them.</p>
+
+  <h2>Stretch Film</h2>
+  <p>Clear, clingy film that wraps a pallet load into one stable unit and keeps out dust and moisture. <strong>Hand rolls</strong> for wrapping by hand and <strong>machine rolls</strong> for stretch-wrapping machines, in the thickness and width to suit your load and your machine.</p>
+
+  <h2>Strapping</h2>
+  <p>Straps that hold cartons to the pallet and bundles together.</p>
+  <ul>
+    <li><strong>PP strap</strong> (polypropylene) for light to medium loads: economical and easy to use by hand.</li>
+    <li><strong>PET strap</strong> (polyester) for heavy loads: it stretches very little and keeps its tension, so the load stays tight in transit.</li>
+  </ul>
+
+  <h2>Corrugated Boxes</h2>
+  <p><strong>3-ply</strong> for light goods, <strong>5-ply</strong> for heavier goods and <strong>7-ply</strong> for heavy and export loads. Tell us the product, its weight and how high the boxes will be stacked, and we will suggest the right board.</p>
+
+  <h2>Bubble Wrap</h2>
+  <p>Air-bubble film to cushion fragile and finished surfaces, in the roll size and bubble size you need.</p>
+
+  <h2>Pallets Delivered Ready to Ship</h2>
+  <p>We can supply your pallets <strong>stretch-wrapped, with your boxes already on them</strong>, so they go straight into the truck or container. Combine this with our <a href="/heat-treated-pallets/">heat-treated export pallets</a> for a shipment that is packed and ready for customs, or see our <a href="/custom-pallets/">custom pallets</a> built to your carton size.</p>
+</OfferPage>

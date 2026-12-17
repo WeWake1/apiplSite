@@ -1,0 +1,51 @@
+---
+import OfferPage from '../layouts/OfferPage.astro';
+import { site } from '../data/site';
+
+const faqs = [
+  { q: 'Do plywood pallets need fumigation or heat treatment for export?', a: 'Not if they are made wholly of plywood or other processed wood. ISPM-15, the international rule for wood packaging, exempts packaging made wholly of processed wood such as plywood, particle board and OSB, because glue, heat and pressure already remove pests. If the pallet has any solid wood parts, those must be treated and the pallet marked.' },
+  { q: 'Do plywood pallets need an ISPM-15 stamp?', a: 'A pallet made wholly of plywood does not. A pallet with solid wood parts does, and we heat treat and stamp those in our own chamber.' },
+  { q: 'What plywood thickness do you use?', a: 'It depends on your load. Tell us the weight per pallet and how it will be handled, and we will choose the thickness and grade to suit.' },
+  { q: 'How much does a plywood pallet cost?', a: 'It depends on the size, the plywood specification and the quantity. Send us your requirement and we will quote within one working day.' },
+];
+---
+
+<OfferPage
+  title="Plywood Pallets in Bangalore | Built to Your Requirement"
+  description="Plywood pallets in Bangalore, built to your size with the plywood thickness and grade your load needs. Exempt from ISPM-15 when made wholly of plywood."
+  h1="Plywood Pallets"
+  tagline="A flat, closed deck for bags and cartons, built to your size, and no export treatment when it is all plywood."
+  serviceName="Plywood pallets made to order"
+  faqs={faqs}
+  whatsappText="Hello Ambica Patterns, I would like a quote for plywood pallets."
+  cta={{ title: 'Tell Us About Your Load', text: 'Send us the size, the weight per pallet and where it is going. We reply with a quote and the plywood we recommend within one working day.', label: 'Request a Quote' }}
+>
+  <p>A plywood pallet has a deck of plywood sheets instead of separate boards. It gives a flat, closed surface for bags, small cartons and loose parts. Made entirely of plywood, it can go for export without heat treatment. We build plywood pallets to your size, with the plywood thickness and grade your load needs.</p>
+
+  <h2>Why Choose Plywood</h2>
+  <ul>
+    <li><strong>No export treatment, if it is all plywood.</strong> Plywood is processed wood: glue, heat and pressure in its manufacture already remove pests. A pallet made <strong>wholly</strong> of plywood or other processed wood needs no heat treatment, no IPPC stamp and no fumigation under ISPM-15.</li>
+    <li><strong>A flat, closed deck.</strong> No gaps between boards, so bags, small cartons and loose parts sit flat and do not fall through or snag.</li>
+    <li><strong>Light and neat.</strong> Smooth surfaces and a uniform look that suits clean industries.</li>
+    <li><strong>Built to your requirement.</strong> Size, plywood thickness and grade are chosen for your product and load.</li>
+  </ul>
+  <p><strong>Important for export:</strong> if any part of the pallet is solid wood (for example solid wood blocks), it is no longer "wholly processed wood". Then the solid wood must be heat treated and the pallet stamped, which we do in our own registered chamber ({site.ippc}). Tell us the destination and we will build it the right way.</p>
+
+  <h2>Plywood or Solid Wood?</h2>
+  <table>
+    <thead><tr><th></th><th>Plywood pallet</th><th>Solid wood (pinewood)</th></tr></thead>
+    <tbody>
+      <tr><td>Export treatment</td><td>None, if made wholly of processed wood</td><td>Heat treated and stamped {site.ippc} HT</td></tr>
+      <tr><td>Deck</td><td>One solid sheet</td><td>Boards with gaps</td></tr>
+      <tr><td>Best for</td><td>Bags, small cartons, clean loads, export without treatment</td><td>Most loads, heavy loads, repeated use</td></tr>
+    </tbody>
+  </table>
+  <p>For one-piece moulded pallets that also need no treatment, see <a href="/compressed-wood-pallets/">compressed wood pallets</a>. For heavier loads, see <a href="/rubberwood-pallets/">rubberwood pallets</a> and <a href="/products/hardwood-pallets/">hardwood pallets</a>.</p>
+
+  <h2>How Ordering Works</h2>
+  <ol>
+    <li><strong>Tell us</strong> the size, the weight per pallet, how it is handled and where it is going.</li>
+    <li><strong>Get a quote</strong> within one working day, with the plywood specification we recommend.</li>
+    <li><strong>We deliver</strong> to your factory or packing site anywhere in South India.</li>
+  </ol>
+</OfferPage>

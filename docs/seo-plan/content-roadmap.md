@@ -29,7 +29,7 @@ Pace: about 2–4 pages per session. Commercial pages come before guides, becaus
 | **Custom pallets** (pinewood, jungle wood, acacia, eucalyptus, neem, mango, babool) | custom wooden pallets, pinewood pallet manufacturers in bangalore, jungle wood pallets manufacturer | Owner's main product |
 | **Plastic pallets** (new and used) | plastic pallets (Bing India: 731 a year, about half of "wooden pallets"), plastic pallets bangalore, used plastic pallets in bangalore | Big demand; no page yet |
 
-## Phase 3: new commercial pages (wave 2)
+## Phase 3: new commercial pages (wave 2) — **live 17 Dec 2026** (7 pages; seaworthy packing dropped)
 
 | Page | Main searches | Status |
 |---|---|---|

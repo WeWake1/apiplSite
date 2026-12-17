@@ -1,0 +1,66 @@
+# Builds the site on every push to main and publishes the built files (dist/) to the `deploy` branch.
+# Hostinger watches the `deploy` branch and puts it in public_html of ambicapatterns.com.
+#
+# The build runs here and not on Hostinger because the sitemap's <lastmod> dates come from Git history
+# (src/pages/sitemap.xml.ts), and Hostinger's copy of the repository has no history.
+# The `deploy` branch only ever holds built files: never edit or merge it by hand.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # "Run workflow" button on the Actions tab, to redeploy without a new commit
+
+permissions:
+  contents: write # to push the deploy branch
+
+concurrency:
+  group: deploy # one run at a time, so two pushes never race on the deploy branch
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # full history: the sitemap dates come from git log
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - run: npm run build
+
+      - name: Check the build
+        run: |
+          for f in index.html 404.html sitemap.xml .htaccess _astro/.htaccess contact.php; do
+            [ -f "dist/$f" ] || { echo "::error::dist/$f is missing"; exit 1; }
+          done
+          grep -q '<lastmod>' dist/sitemap.xml || { echo "::error::the sitemap has no lastmod dates"; exit 1; }
+          echo "$(find dist -type f | wc -l) files, $(grep -c '<url>' dist/sitemap.xml) sitemap URLs"
+
+      - name: Publish dist/ to the deploy branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Stage dist/ (hidden .htaccess files included) in a separate index, so main's files are untouched.
+          export GIT_INDEX_FILE="$RUNNER_TEMP/deploy-index"
+          (cd dist && git --git-dir="$GITHUB_WORKSPACE/.git" --work-tree=. add -A .)
+          tree=$(git write-tree)
+
+          parent=$(git rev-parse -q --verify refs/remotes/origin/deploy || true)
+          if [ -n "$parent" ] && [ "$(git rev-parse "$parent^{tree}")" = "$tree" ]; then
+            echo "The built site is unchanged, so there is nothing to deploy."
+            exit 0
+          fi
+
+          subject=$(git log -1 --format=%s "$GITHUB_SHA")
+          commit=$(git commit-tree "$tree" ${parent:+-p "$parent"} -m "Deploy ${GITHUB_SHA:0:7}: $subject")
+          git push origin "$commit:refs/heads/deploy"
+          echo "Pushed $commit to deploy; Hostinger picks it up from there."
